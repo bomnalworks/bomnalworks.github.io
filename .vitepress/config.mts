@@ -48,8 +48,8 @@ export default defineConfig({
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
     ['meta', { property: 'og:site_name', content: '봄날웍스' }],
     ['meta', { property: 'og:locale', content: 'ko_KR' }],
-    ['script', { async: '', src: `https://www.googletagmanager.com/gtag/js?id=${GA_ID}` }],
-    ['script', {}, `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments)} gtag('js', new Date()); gtag('config', '${GA_ID}', { anonymize_ip: true })`],
+    // 실제 도메인에서만 켠다. localhost·사내 IP·미리보기 서버 조회는 통계에 넣지 않는다
+    ['script', {}, `if (location.hostname === 'bomnalworks.com' || location.hostname === 'www.bomnalworks.com') { window.dataLayer = window.dataLayer || []; window.gtag = function(){dataLayer.push(arguments)}; gtag('js', new Date()); gtag('config', '${GA_ID}', { anonymize_ip: true }); var ga = document.createElement('script'); ga.async = true; ga.src = 'https://www.googletagmanager.com/gtag/js?id=${GA_ID}'; document.head.appendChild(ga) }`],
     ...(ADSENSE_CLIENT
       ? [['script', { async: '', crossorigin: 'anonymous', src: `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}` }] as [string, Record<string, string>]]
       : [])
