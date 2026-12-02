@@ -35,6 +35,7 @@ A4 용지에 바로 인쇄할 수 있는 PDF입니다. 찻주전자, 잠자는 �
 
 - **한국에서 바로 받기 (A4 PDF 30장):** [크레킷에서 받기](https://bomnalworks.crekit.io/l/deals/g7dvev7n) — 결제 후 바로 내려받습니다. 가정 또는 기관 한 곳 안에서는 필요한 만큼 인쇄해 쓰실 수 있습니다.
 - **해외에서 종이책으로 (미국 아마존 페이퍼백, 8.5×11인치):** [Cozy & Easy Large Print Coloring Book for Seniors](https://www.amazon.com/dp/B0HT8PBMWT)
+  - 2권, 옛 추억 그림 50장: [Cozy & Easy Good Old Days Large Print Coloring Book for Seniors](https://www.amazon.com/dp/B0HTBKQBMK)
 
 ## 이렇게 쓰면 좋습니다
 
