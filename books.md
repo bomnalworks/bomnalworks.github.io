@@ -30,6 +30,8 @@ description: 0원부터 따라 하는 과정 전자책과 바로 인쇄해 쓰�
       <p>큰 그림, 굵은 선. 집에서 바로 인쇄해 쓰는 색칠 도안입니다. 가정 또는 기관 한 곳 안에서는 필요한 만큼 인쇄해 쓰실 수 있습니다.</p>
       <p class="buy-links"><a href="https://bomnalworks.crekit.io/l/deals/g7dvev7n">크레킷에서 보기 · 3,900원</a></p>
       <p class="price-note">12월 31일까지 특가 · 정가 <span class="num">4,900</span>원</p>
+      <p>해외에서는 종이책으로도 삽니다. 미국 아마존 페이퍼백(8.5×11인치), 1권과 2권(옛 추억 그림 50장)입니다.</p>
+      <p class="buy-links"><a href="https://www.amazon.com/dp/B0HT8PBMWT">아마존 1권 · $9.99</a><a href="https://www.amazon.com/dp/B0HTBKQBMK">아마존 2권 · $9.99</a></p>
     </div>
   </div>
   <div class="book">
