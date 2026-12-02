@@ -16,7 +16,7 @@ description: 0원부터 따라 하는 과정 전자책과 바로 인쇄해 쓰�
     <div>
       <h3>홈페이지 월세 탈출</h3>
       <p class="book-for">공방·작은 가게·프리랜서 1인 사업자 · PDF <span class="num">89</span>쪽</p>
-      <p>홈페이지 빌더 1년 <strong class="big-num">19만 원</strong>을 0원으로. 코드를 한 줄도 직접 쓰지 않고 AI 채팅과 GitHub 화면만으로 가게 소개 홈페이지를 만들고, 검색 등록과 내 도메인 연결까지 합니다. 실습에서 1장부터 7장까지 3시간이 안 걸렸습니다.</p>
+      <p>홈페이지 빌더 1년 <strong class="big-num">19만 원</strong>을 0원으로. 코드를 한 줄도 직접 쓰지 않고 AI 채팅과 GitHub 화면만으로 가게 소개 홈페이지를 만들고 검색 등록과 내 도메인 연결까지 합니다. 실습에서 1장부터 7장까지 3시간이 안 걸렸습니다.</p>
       <p class="buy-links"><a href="https://bomnalworks.crekit.io/l/deals/2yoq0rjq">크레킷에서 보기 · 10,000원</a></p>
       <p class="price-note">12월 31일까지 특가 · 정가 <span class="num">12,900</span>원</p>
       <p><a href="/blog/2026-11-24-homepage-ebook">책 소개와 차례 자세히 →</a></p>
