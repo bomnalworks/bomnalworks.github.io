@@ -32,6 +32,7 @@ description: 봄날웍스(bomnalworks.com)와 봄날 운세 오락실(play.bomna
 
 - 토정비결에 넣은 생년월일 (다음에 오면 바로 결과를 보여 주려고)
 - 게임별 최고 기록, 전적, 하던 판, 난이도·모드(보통·전문가)·소리 설정
+- 오락실에서 고른 화면 언어 (다음에 오면 그 언어 페이지로 열려고)
 - 지난번 명예의 전당에 쓴 이니셜 (다음에 미리 채우려고), 단계 게임에서 이니셜을 남긴 판 (그 뒤로 기록을 고쳐 쓰려고)
 - 단계 게임 순위용 기록: 1단계부터 이어 온 단계와 걸린 시간
 
@@ -50,7 +51,7 @@ description: 봄날웍스(bomnalworks.com)와 봄날 운세 오락실(play.bomna
 **방문 통계 (두 사이트)**
 Google 애널리틱스가 쿠키로 방문을 셉니다. 브라우저에서 쿠키를 막거나, Google이 제공하는 [애널리틱스 차단 부가 기능](https://tools.google.com/dlpage/gaoptout)을 쓰면 통계에 잡히지 않습니다. 사이트 이용에는 지장이 없습니다.
 
-**쿠팡 파트너스 배너 (봄날 운세 오락실)**
+**쿠팡 파트너스 배너 (봄날 운세 오락실 한국어 페이지)**
 결과와 게임 아래의 상품 배너는 쿠팡이 보내는 화면입니다. 배너를 보거나 누르면 쿠팡이 쿠키를 쓸 수 있고, 그 정보는 쿠팡의 개인정보처리방침을 따릅니다. 이 사이트는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
 
 **Google 광고**
@@ -62,6 +63,15 @@ Google 애널리틱스가 쿠키로 방문을 셉니다. 브라우저에서 쿠�
 
 **쿠키를 막는 방법**
 크롬은 설정 → 개인정보 보호 및 보안 → 서드 파티 쿠키, 사파리는 설정 → 개인정보 보호에서 쿠키를 막을 수 있습니다. 막아도 두 사이트의 글과 게임은 그대로 쓸 수 있습니다.
+
+## 외국어 페이지와 국외 이용자 (오락실)
+
+봄날 운세 오락실에는 영어 페이지(`play.bomnalworks.com/en/`)도 있습니다. 영어 페이지에도 이 방침이 그대로 적용되고, 받는 정보는 한국어 페이지와 같습니다.
+
+- 쿠팡 파트너스 배너는 한국어 페이지에만 붙입니다. 영어 페이지에는 광고가 없습니다.
+- 머리의 언어 목록에서 언어를 고르면 그 선택을 브라우저에 저장해 두고, 다음에 오면 그 언어 페이지로 엽니다. 서버로는 보내지 않습니다.
+- 국외에서 접속해도 아래 [다른 곳에 맡기는 일](#다른-곳에-맡기는-일)의 서비스(미국 회사)를 똑같이 거칩니다.
+- 영어 요약은 [맨 아래](#english)에 있습니다. 한국어 원문과 다르면 한국어 원문을 따릅니다.
 
 ## 다른 곳에 맡기는 일
 
@@ -110,4 +120,19 @@ Google 애널리틱스가 쿠키로 방문을 셉니다. 브라우저에서 쿠�
 
 - 2026년 11월 27일: 처음 만듦 (bomnalworks.com 방문 통계 포함)
 - 2026년 12월 1일: 오락실 기록 공유(브라우저에서 이미지 생성, 서버 전송 없음)와 게임 모드 저장을 적음
+- 2026년 12월 1일: 오락실 영어 페이지(/en/)를 열며 국외 이용자 안내, 화면 언어 저장, 영어 요약을 적음. 쿠팡 배너는 한국어 페이지에만
 - 2026년 12월 2일: 명예의 전당 리그(보통·전문가)·뱀 게임 오늘의 판(사흘 뒤 삭제)·화살·물감 퍼즐 순위표(같은 이니셜 기록 갱신)를 적음
+
+## For visitors outside Korea (English) {#english}
+
+A short English summary of the policy above. If anything differs, the Korean text prevails.
+
+- **Who we are**: Bomnal Works (봄날의곰), a small business in Korea, runs bomnalworks.com and Bomnal Arcade (play.bomnalworks.com, with English pages under /en/). Contact: contact@bomnalworks.com.
+- **No sign-up**: there are no accounts and no forms asking for your name, phone number or address.
+- **Stored only in your browser**: game records and progress, mode and sound settings, the language you picked, the initials you last used, and your stage-game progress for the rankings (stages cleared in a row from stage 1 and time taken). We can't see any of it. Clearing this site's data in your browser deletes it.
+- **Hall of Fame**: only if you choose to submit, we store your initials (up to 3 letters or digits), score (for stage games, the stage reached and time taken) and date, to show the top 5 per game and league. In stage games (Arrows, Pour) the same initials' record is updated as you clear more stages. Entries are deleted as soon as they drop out of the top 5; the Snake "daily board" is deleted after 3 days. Your IP address is kept in server memory for 1 minute to stop spam and is never saved.
+- **Sharing a result**: the result image is made in your browser and goes only to the app you choose. It is not sent to our servers.
+- **Analytics**: we use Google Analytics cookies, with IP anonymization, to count visits. We send event names such as "started" or "cleared", never your scores or moves. You can block cookies or use Google's [opt-out add-on](https://tools.google.com/dlpage/gaoptout); the games work the same either way.
+- **Ads**: the English pages have no ads. Korean pages may show Coupang Partners banners.
+- **Service providers**: GitHub (hosting), Cloudflare (domain, email forwarding, Hall of Fame server) and Google (email, analytics) handle data for us. All are US companies.
+- **Your rights**: email contact@bomnalworks.com to see, correct or delete your data, or to remove your Hall of Fame initials. We reply within 10 days.
