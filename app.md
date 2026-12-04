@@ -15,7 +15,7 @@ description: 봄날웍스가 직접 만들어 쓰는 작은 프로그램. 폰과
       <h3>봄날 메모</h3>
       <p class="book-for">바탕화면 스티커 메모 · 윈도우 · 리눅스 민트 · 무료</p>
       <p>바탕화면에 붙여 두는 메모입니다. 더블클릭하면 작은 정사각형으로 접히고 핀을 누르면 다른 창 위에 늘 떠 있습니다. 메모 한 장이 글 파일 하나라서 폴더를 폰과 맞춰 두면 폰에서도 같은 메모를 열어 씁니다. 리눅스 민트로 옮긴 첫날 만들었습니다.</p>
-      <p class="buy-links"><a href="https://github.com/bomnalworks/bommemo/releases/latest/download/BomnalMemo.exe">윈도우용 받기</a> <a href="#리눅스-민트">리눅스 민트용 받기</a></p>
+      <p class="buy-links"><a href="https://github.com/bomnalworks/bommemo/releases/latest/download/BomnalMemo.exe">윈도우용 받기</a> <a href="https://github.com/bomnalworks/bommemo/archive/refs/heads/main.zip">리눅스 민트용 받기 (zip)</a></p>
       <p class="price-note">윈도우 PC와 리눅스 민트 22.3(시나몬)에서 직접 써 보고 확인했습니다</p>
     </div>
   </div>
