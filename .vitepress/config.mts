@@ -57,10 +57,11 @@ export default defineConfig({
   themeConfig: {
     siteTitle: '봄날웍스',
     logo: { light: '/logo/symbol.svg', dark: '/logo/symbol-ivory.svg', alt: '' },
-    // 손 · 책 · 놀이 (BRAND.md 1장 브랜드 구조) + 블로그(기록)
+    // 손 · 책 · 앱 · 놀이 (BRAND.md 1장 브랜드 구조) + 블로그(기록)
     nav: [
       { text: '손', link: '/work', activeMatch: '^/work' },
       { text: '책', link: '/books', activeMatch: '^/books' },
+      { text: '앱', link: '/app', activeMatch: '^/app' },
       { text: '놀이', link: PLAY_URL },
       { text: '기록', link: '/blog/', activeMatch: '^/blog/' }
     ],
