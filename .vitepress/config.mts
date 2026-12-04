@@ -71,7 +71,7 @@ export default defineConfig({
     returnToTopLabel: '맨 위로',
     sidebarMenuLabel: '메뉴',
     footer: {
-      message: `작게 만들고, 숫자 그대로 적습니다.<br>봄날의곰 (Bomnal Works) · 사업자등록번호 264-01-02496 · contact@bomnalworks.com<br>놀이 · <a href="${PLAY_URL}">봄날 운세 오락실</a> · <a href="/privacy">개인정보처리방침</a>`,
+      message: `작게 만들고, 숫자 그대로 적습니다.<br>봄날의곰 (Bomnal Works) · 사업자등록번호 264-01-02496 · contact@bomnalworks.com<br>놀이 · <a href="${PLAY_URL}">봄날 운세 오락실</a> · <a href="/privacy">개인정보처리방침</a><br>소식 · <a href="https://www.threads.com/@bomnalworks">스레드</a> · <a href="https://www.instagram.com/bomnalworks/">인스타그램</a> · <a href="https://www.facebook.com/profile.php?id=61596834332851">페이스북</a>`,
       copyright: '© 2026 Bomnal Works'
     },
     // 테마 컴포넌트가 읽는 값
