@@ -5,10 +5,6 @@ hero:
   name: 봄날웍스
   text: 작게 만들고,<br>숫자 그대로 적습니다.
   tagline: 직접 하실 분께는 과정을 담은 책을, 맡기실 분께는 묵묵한 손을 내어 드립니다.
-  image:
-    light: /logo/symbol.svg
-    dark: /logo/symbol-ivory.svg
-    alt: 봄날웍스 곰
   actions:
     - theme: brand
       text: 직접 해 보기 · 책
@@ -19,6 +15,7 @@ hero:
 ---
 
 <!-- 브랜드 기준: bomnal/brand/BRAND.md - 첫 화면은 "직접 할까(책), 맡길까(손)" 두 갈래 -->
+<!-- 첫 화면 그림(봄날의 작업실)은 theme/index.ts 의 home-hero-after 슬롯 → HeroScene.vue → public/scene/ (원본 brand/hero-scene). 2026-12-05 로고 곰 그림에서 바꿈. 접는 기준: 2027-01-04까지 책·맡기기 유입이 늘지 않거나 휴대폰에서 느리면 image 를 되돌린다 -->
 
 <section id="what" class="home-section">
 
