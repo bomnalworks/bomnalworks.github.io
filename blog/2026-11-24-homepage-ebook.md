@@ -84,9 +84,11 @@ draft: false
 <div class="buy-links">
   <a href="https://bomnalworks.crekit.io/l/deals/2yoq0rjq" target="_blank" rel="noopener">크레킷에서 구매하기</a>
   <a href="https://kmong.com/gig/876729" target="_blank" rel="noopener">크몽에서 구매하기</a>
+  <a href="https://www.latpeed.com/products/-Kr4-" target="_blank" rel="noopener">래피드에서 구매하기</a>
 </div>
 
 - **크레킷**: 회원가입 없이 이메일로 결제하고 바로 PDF를 받습니다. 받는 파일에는 구매자 정보가 워터마크로 들어갑니다.
 - **크몽**: 크몽 결제로 사고, 막힌 곳을 메시지로 도와드리는 코칭 옵션도 함께 고를 수 있습니다.
+- **래피드**: 래피드 결제로 사고 PDF를 받습니다. 앞 3쪽을 미리 볼 수 있습니다.
 
 책의 화면, 버튼 이름, 무료 범위, 가격은 2026년 11월에 직접 따라 하며 확인한 내용입니다. 서비스 화면과 정책은 바뀔 수 있습니다. 실습에 쓴 "봄날비누공방"은 가상의 공방이고, 사진은 허락을 받아 썼습니다.
