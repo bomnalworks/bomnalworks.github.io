@@ -6,7 +6,7 @@ description: 봄날웍스가 직접 만들어 쓰는 작은 프로그램. 폰과
 
 # 앱 · 직접 만들어 무료로 나눕니다
 
-제가 매일 쓰려고 만든 작은 프로그램입니다. 무료이고 소스도 모두 공개했습니다. 회원가입도 광고도 없습니다.
+제가 매일 쓰려고 만든 작은 프로그램입니다. 무료이고 회원가입도 광고도 없습니다. 이 페이지에서 바로 받습니다.
 
 <div class="book-list">
   <div class="book">
@@ -15,7 +15,7 @@ description: 봄날웍스가 직접 만들어 쓰는 작은 프로그램. 폰과
       <h3>봄날 메모</h3>
       <p class="book-for">바탕화면 스티커 메모 · 윈도우 · 리눅스 민트 · 무료</p>
       <p>바탕화면에 붙여 두는 메모입니다. 더블클릭하면 작은 정사각형으로 접히고 핀을 누르면 다른 창 위에 늘 떠 있습니다. 메모 한 장이 글 파일 하나라서 폴더를 폰과 맞춰 두면 폰에서도 같은 메모를 열어 씁니다. 리눅스 민트로 옮긴 첫날 만들었습니다.</p>
-      <p class="buy-links"><a href="https://github.com/bomnalworks/bommemo/releases/latest/download/BomnalMemo.exe">윈도우용 받기</a> <a href="https://github.com/bomnalworks/bommemo/archive/refs/heads/main.zip">리눅스 민트용 받기 (zip)</a></p>
+      <p class="buy-links"><a href="/files/app/BomnalMemo.exe" download>윈도우용 받기</a> <a href="/files/app/bommemo-linux.zip" download>리눅스 민트용 받기 (zip)</a></p>
       <p class="price-note">윈도우 PC와 리눅스 민트 22.3(시나몬)에서 직접 써 보고 확인했습니다</p>
     </div>
   </div>
@@ -57,7 +57,7 @@ description: 봄날웍스가 직접 만들어 쓰는 작은 프로그램. 폰과
 
 민트에는 필요한 것(Python 3, GTK 3)이 이미 들어 있어서 따로 설치할 게 없습니다.
 
-1. [소스 받기(zip)](https://github.com/bomnalworks/bommemo/archive/refs/heads/main.zip)를 눌러 받고 원하는 곳에 압축을 풉니다.
+1. 위의 **리눅스 민트용 받기**로 `bommemo-linux.zip`을 받아 원하는 곳에 압축을 풉니다. 프로그램이 푼 `bommemo` 폴더에서 바로 실행되니, 설치한 뒤에도 이 폴더는 지우지 마세요.
 2. 푼 폴더에서 터미널을 열고 `sh install.sh`를 실행합니다. 관리자 비밀번호는 필요 없습니다.
 3. 메뉴에서 **봄날 메모**를 엽니다. 다음 로그인부터는 저절로 켜집니다.
 
@@ -65,7 +65,20 @@ description: 봄날웍스가 직접 만들어 쓰는 작은 프로그램. 폰과
 
 ## 폰과 맞추기
 
-메모 폴더를 [Syncthing](https://syncthing.net/)(무료)으로 폰과 공유하면, 폰에서는 Markor 같은 메모 앱으로 같은 메모를 열어 씁니다. 제 경우 폰에서 저장한 메모가 PC에 12초 만에 떴습니다. 서버나 계정을 거치지 않고 내 기기끼리만 오갑니다. 자세한 순서는 [GitHub 안내](https://github.com/bomnalworks/bommemo#폰과-맞추기-syncthing)에 있습니다.
+메모 폴더를 [Syncthing](https://syncthing.net/)(무료)으로 폰과 공유하면, 폰에서는 Markor 같은 메모 앱으로 같은 메모를 열어 씁니다. 제 경우 폰에서 저장한 메모가 PC에 12초 만에 떴습니다. 서버나 계정을 거치지 않고 내 기기끼리만 오갑니다. 리눅스 민트 PC 기준 순서입니다.
+
+1. PC 터미널에서 `sudo apt install -y syncthing`, 이어서 `systemctl --user enable --now syncthing`을 실행합니다.
+2. 방화벽을 켜 두었다면 `sudo ufw allow syncthing`도 실행합니다.
+3. 브라우저에서 `127.0.0.1:8384`를 열고 `~/메모` 폴더를 공유 폴더로 추가합니다.
+4. 폰에는 플레이스토어에서 Syncthing-Fork와 Markor를 설치합니다. Syncthing-Fork가 묻는 권한은 모두 허용하고 폰 설정에서 이 앱의 배터리 사용을 "제한 없음"으로 둡니다.
+5. PC 화면의 작업 → ID 표시에 나오는 QR을 폰으로 찍어 기기를 추가합니다.
+6. 폴더 공유 요청이 오면 수락하고 Markor에서 그 폴더를 엽니다.
+
+잘 안 될 때
+
+- 폰에서 Syncthing을 최근 앱 목록에서 밀어 닫으면 동기화가 멈춥니다.
+- 폰에서 고친 게 안 넘어오면 Syncthing-Fork 폴더 화면에서 "다시 스캔"을 누릅니다.
+- 두 기기에서 같은 메모를 동시에 고치면 충돌 사본이 생기고 메모 띠에 ⚠ 표시가 뜹니다. 폴더를 열어 내용을 합친 다음 사본을 지우면 됩니다.
 
 ## 지우기
 
@@ -75,7 +88,6 @@ description: 봄날웍스가 직접 만들어 쓰는 작은 프로그램. 폰과
 
 봄날 메모는 인터넷으로 아무것도 보내지 않습니다. 메모, 창 위치, 설정은 모두 이 PC의 폴더에만 저장됩니다. 우클릭 메뉴의 **버그 알리기**를 누르면 이 PC의 메일 프로그램이 열리고 보낼지는 직접 정합니다. 자세한 내용은 [개인정보처리방침](/privacy#봄날-메모-pc-앱)에 있습니다.
 
-## 버그와 소스
+## 버그 알리기
 
 - 이상한 점이 있으면 우클릭 → **버그 알리기**로 알려 주세요. 메일 제목에 `[봄날메모]`가 붙어 있으면 따로 모아 봅니다.
-- 소스와 바뀐 기록: [github.com/bomnalworks/bommemo](https://github.com/bomnalworks/bommemo) (MIT 라이선스)
