@@ -42,6 +42,74 @@ export default defineConfig({
   lastUpdated: false,
   srcExclude: ['README.md', ...scheduled],
   sitemap: { hostname: 'https://bomnalworks.com' },
+  transformHead({ pageData }) {
+    const rel = pageData.relativePath
+      .replace(/(^|\/)index\.md$/, '$1')
+      .replace(/\.md$/, '')
+    const canonical = `https://bomnalworks.com/${rel}`
+    const isHome = rel === ''
+    const isBlogPost = rel.startsWith('blog/') && rel !== 'blog/'
+    const pageTitle = pageData.title
+      ? `${pageData.title} | 봄날웍스`
+      : '봄날웍스 | 작게 만들고, 숫자 그대로 적습니다'
+    const pageDesc =
+      pageData.description ||
+      pageData.frontmatter?.description ||
+      '작게 만들고, 숫자 그대로 적습니다. 작은 사업체의 업무 시스템과 0원 홈페이지를 만들고, 그 과정을 전자책과 블로그에 남깁니다.'
+
+    const jsonLd = isHome
+      ? {
+          '@context': 'https://schema.org',
+          '@graph': [
+            {
+              '@type': 'Organization',
+              name: '봄날웍스 (봄날의곰)',
+              url: 'https://bomnalworks.com/',
+              email: 'contact@bomnalworks.com',
+              logo: 'https://bomnalworks.com/og.png',
+              sameAs: [
+                'https://www.threads.com/@bomnalworks',
+                'https://www.instagram.com/bomnalworks/',
+                'https://www.facebook.com/profile.php?id=61596834332851'
+              ]
+            },
+            {
+              '@type': 'WebSite',
+              name: '봄날웍스',
+              url: 'https://bomnalworks.com/',
+              inLanguage: 'ko-KR'
+            }
+          ]
+        }
+      : isBlogPost
+        ? {
+            '@context': 'https://schema.org',
+            '@type': 'Article',
+            headline: pageData.title || '봄날웍스 기록',
+            description: pageDesc,
+            url: canonical,
+            image: 'https://bomnalworks.com/og.png',
+            author: { '@type': 'Organization', name: '봄날웍스', url: 'https://bomnalworks.com/' },
+            ...(pageData.frontmatter?.date ? { datePublished: String(pageData.frontmatter.date).slice(0, 10) } : {})
+          }
+        : {
+            '@context': 'https://schema.org',
+            '@type': 'WebPage',
+            name: pageTitle,
+            description: pageDesc,
+            url: canonical,
+            isPartOf: { '@type': 'WebSite', name: '봄날웍스', url: 'https://bomnalworks.com/' }
+          }
+
+    return [
+      ['link', { rel: 'canonical', href: canonical }],
+      ['meta', { property: 'og:type', content: isBlogPost ? 'article' : 'website' }],
+      ['meta', { property: 'og:title', content: pageTitle }],
+      ['meta', { property: 'og:description', content: pageDesc }],
+      ['meta', { property: 'og:url', content: canonical }],
+      ['script', { type: 'application/ld+json' }, JSON.stringify(jsonLd)]
+    ]
+  },
   head: [
     // 브랜드 색·로고: bomnal/brand/BRAND.md (로고 원본 brand/logo/, 공유 이미지 brand/src/og.html)
     ['meta', { name: 'theme-color', content: '#f7f4ed', media: '(prefers-color-scheme: light)' }],

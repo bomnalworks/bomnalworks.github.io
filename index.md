@@ -49,26 +49,30 @@ hero:
 </div>
 
 <div class="home-hub">
-  <a class="hub-item" href="https://seo.bomnalworks.com/">
+  <div class="hub-item">
     <span class="svc-tag">도구 · 무료</span>
     <strong>무료 SEO · 검색등록 진단</strong>
-    <span>주소만 넣으면 12가지 SEO 점검과 JSON-LD 생성</span>
-  </a>
-  <a class="hub-item" href="/app">
+    <p>주소만 넣으면 12가지 SEO 점검과 JSON-LD 생성</p>
+    <a class="card-go" href="https://seo.bomnalworks.com/">진단 열기 →</a>
+  </div>
+  <div class="hub-item">
     <span class="svc-tag">앱 · 무료</span>
     <strong>봄날 메모 · ClaudePet</strong>
-    <span>회원가입 없이 PC에서 바로 쓰는 작은 도구</span>
-  </a>
-  <a class="hub-item" href="https://play.bomnalworks.com/">
+    <p>회원가입 없이 PC에서 바로 쓰는 작은 도구</p>
+    <a class="card-go" href="/app">앱 보기 →</a>
+  </div>
+  <div class="hub-item">
     <span class="svc-tag">놀이 · 무료</span>
     <strong>봄날 운세 오락실</strong>
-    <span>2027 토정비결과 추억의 게임 · 서버 전송 없음</span>
-  </a>
-  <a class="hub-item hub-all" href="/services">
+    <p>2027 토정비결과 추억의 게임 · 서버 전송 없음</p>
+    <a class="card-go" href="https://play.bomnalworks.com/">놀러 가기 →</a>
+  </div>
+  <div class="hub-item hub-all">
     <span class="svc-tag">모아보기</span>
-    <strong>전체 한눈에 보기 →</strong>
-    <span>책·외주·도구·앱·놀이까지 한곳에</span>
-  </a>
+    <strong>전체 한눈에 보기</strong>
+    <p>책·외주·도구·앱·놀이까지 한곳에</p>
+    <a class="card-go" href="/services">전체 보기 →</a>
+  </div>
 </div>
 
 </section>

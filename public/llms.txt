@@ -1,0 +1,20 @@
+# 봄날웍스 (Bomnal Works · 봄날의곰)
+
+> 작게 만들고, 숫자 그대로 적습니다. 작은 사업체와 1인 사업자를 위해 호스팅 유지비 0원 홈페이지와 작은 업무 시스템을 만들고, 직접 해 본 과정을 전자책·무료 앱·무료 도구·블로그로 남깁니다.
+
+## 주요 페이지
+- 홈: https://bomnalworks.com/
+- 손 (외주 · 0원 홈페이지 세팅 15만 원 / 신규 30만 원 / 기업 리뉴얼 50만 원, VAT 별도): https://bomnalworks.com/work
+- 책 (0원 홈페이지 전자책 · 어르신 색칠공부 도안): https://bomnalworks.com/books
+- 앱 (무료 PC 프로그램 — 봄날 메모 · ClaudePet): https://bomnalworks.com/app
+- 한눈에 보기: https://bomnalworks.com/services
+- 기록 (블로그): https://bomnalworks.com/blog/
+- 개인정보처리방침: https://bomnalworks.com/privacy
+
+## 패밀리 서비스
+- 봄날 SEO 진단 (무료 URL SEO·검색등록 진단 & JSON-LD 생성기): https://seo.bomnalworks.com/
+- 봄날 운세 오락실 (2027 토정비결 · 추억의 게임): https://play.bomnalworks.com/
+
+## 연락처
+- 사업자: 봄날의곰 (Bomnal Works) · 사업자등록번호 264-01-02496
+- 이메일: contact@bomnalworks.com
