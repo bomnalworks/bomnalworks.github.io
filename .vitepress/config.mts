@@ -28,6 +28,10 @@ const GA_ID = 'G-VFY32V5YRJ'
 const ADSENSE_CLIENT = ''   // 예: 'ca-pub-0000000000000000'
 const ADSENSE_SLOT = ''     // 글 하단 광고 단위 ID
 
+// 무료 문의 웹폼(Web3Forms, 월 250건 무료). https://web3forms.com 에서 contact@bomnalworks.com 으로 받은 Access Key 를 넣는다.
+// 비어 있는 동안은 방문자 메일 프로그램 + 클립보드 복사로 동작한다.
+const WEB3FORMS_KEY = '76419534-aeb8-4dbd-b840-cc71e9040d3a'
+
 export default defineConfig({
   lang: 'ko-KR',
   title: '봄날웍스',
@@ -71,11 +75,13 @@ export default defineConfig({
     returnToTopLabel: '맨 위로',
     sidebarMenuLabel: '메뉴',
     footer: {
-      message: `작게 만들고, 숫자 그대로 적습니다.<br>봄날의곰 (Bomnal Works) · 사업자등록번호 264-01-02496 · contact@bomnalworks.com<br>놀이 · <a href="${PLAY_URL}">봄날 운세 오락실</a> · <a href="/privacy">개인정보처리방침</a><br>소식 · <a href="https://www.threads.com/@bomnalworks">스레드</a> · <a href="https://www.instagram.com/bomnalworks/">인스타그램</a> · <a href="https://www.facebook.com/profile.php?id=61596834332851">페이스북</a>`,
+      message: `작게 만들고, 숫자 그대로 적습니다.<br>봄날의곰 (Bomnal Works) · 사업자등록번호 264-01-02496 · contact@bomnalworks.com<br><a href="/services">한눈에 보기</a> · <a href="${PLAY_URL}">봄날 운세 오락실</a> · <a href="/privacy">개인정보처리방침</a><br>소식 · <a href="https://www.threads.com/@bomnalworks">스레드</a> · <a href="https://www.instagram.com/bomnalworks/">인스타그램</a> · <a href="https://www.facebook.com/profile.php?id=61596834332851">페이스북</a>`,
       copyright: '© 2026 Bomnal Works'
     },
     // 테마 컴포넌트가 읽는 값
     // @ts-ignore
-    adsense: { client: ADSENSE_CLIENT, slot: ADSENSE_SLOT }
+    adsense: { client: ADSENSE_CLIENT, slot: ADSENSE_SLOT },
+    // @ts-ignore
+    web3formsKey: WEB3FORMS_KEY
   }
 })

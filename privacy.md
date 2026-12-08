@@ -9,8 +9,7 @@ description: 봄날웍스(bomnalworks.com)와 봄날 운세 오락실(play.bomna
 
 ## 한눈에
 
-- 이름·전화번호·주소 같은 정보를 입력받는 화면이 없습니다.
-- 메일로 문의하시면 그 메일만 받습니다.
+- 회원가입이 없고, 문의 양식이나 메일로 직접 보내실 때만 연락처와 내용을 받습니다.
 - 토정비결 생년월일과 게임 기록은 **이용자의 브라우저 안에만** 저장하고, 봄날웍스 서버로 보내지 않습니다.
 - 두 사이트 모두 방문 통계를 위해 Google 애널리틱스 쿠키를 씁니다.
 - 광고가 실리는 페이지에서는 광고 업체(Google, 쿠팡)가 쿠키를 쓸 수 있습니다. 끄는 방법은 [쿠키와 광고](#쿠키와-광고)에 있습니다.
@@ -20,6 +19,7 @@ description: 봄날웍스(bomnalworks.com)와 봄날 운세 오락실(play.bomna
 | 언제 | 받는 것 | 쓰는 곳 | 보관 기간 |
 |---|---|---|---|
 | 메일로 문의할 때 | 보낸 메일 주소, 메일에 적은 이름·내용 | 문의 답변, 견적·작업 진행 | 문의 처리가 끝나면 삭제. 계약을 맺은 경우에는 거래 기록을 세법이 정한 기간(5년) 동안 보관 |
+| 홈페이지 문의 양식으로 보낼 때 | 이름 또는 상호, 이메일, 문의 내용, 상담 유형 (선택: 연락처, 참고 링크) | 문의 답변, 견적·작업 진행 | 문의 처리가 끝나면 삭제. 계약을 맺은 경우에는 거래 기록을 세법이 정한 기간(5년) 동안 보관 |
 | 명예의 전당에 이니셜을 남길 때 (오락실) | 이니셜 영문·숫자 3글자, 점수(단계 게임은 통과 단계와 걸린 시간), 날짜 | 게임별·리그별 1~5등 순위표 표시. 단계 게임(화살·물감)은 처음 남긴 뒤로 단계를 깰 때마다 같은 이니셜 기록을 고쳐 씀 | 순위 밖으로 밀려나면 바로 지워짐. 뱀 게임 "오늘의 판" 순위는 사흘 뒤 지워짐 |
 | 명예의 전당에 올릴 때 (오락실) | 접속 IP 주소 | 짧은 시간에 너무 많이 올리는 것을 막음 | 서버 메모리에만 1분 동안. 저장하지 않음 |
 | 두 사이트의 페이지를 볼 때 | 쿠키, 들어온 경로, 본 페이지, 기기·브라우저 종류, 대략의 지역 | 방문 통계 (Google 애널리틱스, IP 익명화 사용) | Google 애널리틱스의 보관 기간 설정에 따름 |
@@ -75,21 +75,23 @@ Google 애널리틱스가 쿠키로 방문을 셉니다. 브라우저에서 쿠�
 
 ## 봄날 메모 (PC 앱)
 
-`bomnalworks.com/app`에서 나눠 드리는 스티커 메모 프로그램 '봄날 메모'(윈도우·리눅스)는 **인터넷으로 아무것도 보내지 않습니다.**
+`bomnalworks.com/app`에서 나눠 드리는 스티커 메모 프로그램 '봄날 메모'(윈도우·리눅스)는 **메모를 인터넷으로 보내지 않습니다.**
 
 - 메모, 창 위치·크기·색, 설정, 버린 메모는 모두 그 PC의 폴더에만 저장합니다. 봄날웍스는 이 내용을 받지도 보지도 않습니다.
 - 메모 폴더를 폰과 맞추는 Syncthing은 이용자가 직접 설치하는 별도 프로그램이며, 봄날웍스 서버를 거치지 않습니다.
 - 우클릭 메뉴의 **버그 알리기**는 이용자 PC의 메일 프로그램을 열기만 합니다. 보내기로 하면 [메일로 문의할 때](#받는-정보와-쓰는-곳)와 같이 다룹니다. 메일 본문에는 앱 버전과 운영체제 이름이 미리 적혀 있고, 보내기 전에 지울 수 있습니다.
 - 프로그램 파일은 이 사이트(`bomnalworks.com/app`)에서 내려받습니다. 내려받을 때 사이트를 맡긴 GitHub Pages가 접속 기록을 남깁니다.
+- 윈도우판은 켤 때와 하루 한 번 `bomnalworks.com`에서 버전 파일(`/files/app/versions.json`)을 받아 새 버전이 있는지 봅니다. 이때 사이트를 맡긴 GitHub Pages가 접속 기록(IP 주소, 앱 이름과 버전)을 남깁니다. 새 버전이 있으면 업데이트할지 묻고 고르면 새 프로그램 파일을 같은 곳에서 받습니다.
 
 ## ClaudePet (PC 앱)
 
-`bomnalworks.com`에서 나눠 드리는 사용량 위젯 'ClaudePet'(윈도우)은 **봄날웍스로 아무것도 보내지 않습니다.**
+`bomnalworks.com`에서 나눠 드리는 사용량 위젯 'ClaudePet'(윈도우)은 **사용량과 로그인 정보를 봄날웍스로 보내지 않습니다.**
 
 - Claude 사용량은 그 PC에 저장된 Claude Code 로그인 정보로 Anthropic에 3분마다 직접 물어봅니다. 로그인 정보가 만료되면 Anthropic에서 새로 받아 같은 자리에 저장합니다. 로그인 정보는 Anthropic 말고 다른 곳으로 보내지 않습니다.
 - Gemini 사용량은 이용자가 직접 설치한 Antigravity CLI(`agy`)를 그 PC에서 실행해 읽습니다.
 - 지금 쓰는 Claude Code 창의 사용량은 그 PC의 대화 기록 파일에서 토큰 수만 읽습니다. 모델별로 본 가장 큰 토큰 수를 그 PC의 `%LOCALAPPDATA%\ClaudePet\ctx_learn.json`에 저장합니다.
 - 프로그램 파일은 이 사이트에서 내려받습니다. 내려받을 때 사이트를 맡긴 GitHub Pages가 접속 기록을 남깁니다.
+- 켤 때와 하루 한 번 `bomnalworks.com`에서 버전 파일(`/files/app/versions.json`)을 받아 새 버전이 있는지 봅니다. 이때 사이트를 맡긴 GitHub Pages가 접속 기록(IP 주소, 앱 이름과 버전)을 남깁니다. 새 버전이 있으면 업데이트할지 묻고 고르면 새 프로그램 파일을 같은 곳에서 받습니다.
 
 ## 다른 곳에 맡기는 일
 
@@ -97,9 +99,10 @@ Google 애널리틱스가 쿠키로 방문을 셉니다. 브라우저에서 쿠�
 
 | 서비스 | 하는 일 | 거치는 정보 |
 |---|---|---|
-| GitHub (GitHub Pages) | 두 사이트 호스팅, 봄날 메모·ClaudePet 프로그램 파일 배포 | 접속 기록(IP 주소, 브라우저 정보) |
+| GitHub (GitHub Pages) | 두 사이트 호스팅, 봄날 메모·ClaudePet 프로그램 파일 배포와 업데이트 확인 | 접속 기록(IP 주소, 브라우저 정보, 앱 이름과 버전) |
 | Cloudflare | 도메인 연결, 메일 전달, 명예의 전당 서버 | 접속 기록, 문의 메일, 이니셜·점수·날짜 |
 | Google (Gmail) | 문의 메일 보관 | 문의 메일 |
+| Web3Forms | 홈페이지 문의 양식 전송 (연동 키 설정 시) | 입력한 이름·상호, 이메일, 문의 내용, 상담 유형 (선택: 연락처, 참고 링크) |
 | Google (애널리틱스, 애드센스) | 방문 통계, 광고 | 쿠키, 방문 정보 |
 | jsDelivr, Google Fonts | 디자인 시안 페이지(/design/)의 글꼴 전송 | 접속 기록(IP 주소, 브라우저 정보) |
 
@@ -115,7 +118,7 @@ Google 애널리틱스가 쿠키로 방문을 셉니다. 브라우저에서 쿠�
 
 ## 만 14세 미만
 
-회원가입이 없고 이름·연락처를 받지 않습니다. 만 14세 미만이 메일로 문의하실 때는 보호자와 함께 보내 주세요.
+회원가입이 없습니다. 만 14세 미만이 문의 양식이나 메일로 문의하실 때는 보호자와 함께 보내 주세요.
 
 ## 안전하게 지키는 방법
 
@@ -145,17 +148,19 @@ Google 애널리틱스가 쿠키로 방문을 셉니다. 브라우저에서 쿠�
 - 2026년 12월 4일: 고객 디자인 시안 페이지(/design/)가 쓰는 외부 글꼴 서비스(jsDelivr, Google Fonts)를 적음
 - 2026년 12월 4일: 앱 페이지(/app)와 봄날 메모(PC 앱)를 적음 — 인터넷으로 보내는 것 없음, 버그 알리기는 메일 프로그램만 엶, 프로그램 파일은 GitHub에서 배포
 - 2026년 12월 7일: 봄날 메모·ClaudePet 프로그램 파일을 GitHub 대신 이 사이트에서 배포, ClaudePet(PC 앱) 절 추가, 빠져 있던 '다른 곳에 맡기는 일' 제목 복구
+- 2026년 12월 7일: 봄날 메모(윈도우)·ClaudePet에 업데이트 확인을 넣으며, 켤 때와 하루 한 번 bomnalworks.com의 버전 파일을 받는 것과 그 접속 기록을 적음
+- 2026년 12월 8일: 홈페이지 문의 양식(Web3Forms 연동) 추가에 따라 받는 정보와 '다른 곳에 맡기는 일' 표를 고침
 
 ## For visitors outside Korea (English) {#english}
 
 A short English summary of the policy above. If anything differs, the Korean text prevails.
 
 - **Who we are**: Bomnal Works (봄날의곰), a small business in Korea, runs bomnalworks.com and Bomnal Arcade (play.bomnalworks.com, with English pages under /en/). Contact: contact@bomnalworks.com.
-- **No sign-up**: there are no accounts and no forms asking for your name, phone number or address.
+- **No sign-up**: there are no accounts. We only receive contact details and your message if you choose to email us or submit the inquiry form on bomnalworks.com.
 - **Stored only in your browser**: game records and progress, mode and sound settings, the language you picked, the initials you last used, and your stage-game progress for the rankings (stages cleared in a row from stage 1 and time taken). We can't see any of it. Clearing this site's data in your browser deletes it.
 - **Hall of Fame**: only if you choose to submit, we store your initials (up to 3 letters or digits), score (for stage games, the stage reached and time taken) and date, to show the top 5 per game and league. In stage games (Arrows, Pour) the same initials' record is updated as you clear more stages. Entries are deleted as soon as they drop out of the top 5; the Snake "daily board" is deleted after 3 days. Your IP address is kept in server memory for 1 minute to stop spam and is never saved.
 - **Sharing a result**: the result image is made in your browser and goes only to the app you choose. It is not sent to our servers.
 - **Analytics**: we use Google Analytics cookies, with IP anonymization, to count visits. We send event names such as "started" or "cleared", never your scores or moves. You can block cookies or use Google's [opt-out add-on](https://tools.google.com/dlpage/gaoptout); the games work the same either way.
 - **Ads**: the English pages have no ads. Korean pages may show Coupang Partners banners.
-- **Service providers**: GitHub (hosting), Cloudflare (domain, email forwarding, Hall of Fame server) and Google (email, analytics) handle data for us. All are US companies.
+- **Service providers**: GitHub (hosting), Cloudflare (domain, email forwarding, Hall of Fame server), Google (email, analytics) and Web3Forms (inquiry form delivery, when enabled) handle data for us. All are US companies.
 - **Your rights**: email contact@bomnalworks.com to see, correct or delete your data, or to remove your Hall of Fame initials. We reply within 10 days.

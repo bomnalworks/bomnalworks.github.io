@@ -154,3 +154,100 @@
 @media (max-width: 560px) { .book { grid-template-columns: 1fr; } .book img { width: 120px; } }
 /* 밝은/어두운 화면에 따라 둘 중 하나만 보이는 그림 (헤더 로고와 같은 방식) */
 .dark .only-light, html:not(.dark) .only-dark { display: none; }
+
+/* 홈 하단 3칸 허브 (앱 · 놀이 · 전체 보기) */
+.home-hub { margin-top: 20px; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.hub-item { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; border-radius: 14px;
+  background: var(--vp-c-bg-alt); border: 1px solid var(--vp-c-divider); text-decoration: none; color: inherit; transition: border-color 0.2s; }
+.hub-item:hover { border-color: var(--vp-c-brand-1); }
+.hub-item strong { font-size: 1.02rem; color: var(--bomnal-heading); }
+.hub-item span:last-child { font-size: 0.9rem; color: var(--vp-c-text-2); line-height: 1.5; }
+.hub-item.hub-all { background: var(--vp-c-bg-elv); }
+
+/* 손(/work) 고정가 패키지 카드 */
+.pricing-grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); margin: 20px 0 24px; }
+.price-card { display: flex; flex-direction: column; padding: 24px; border-radius: 16px;
+  background: var(--vp-c-bg-elv); border: 1px solid var(--vp-c-divider); }
+.price-card.featured { border: 2px solid var(--vp-c-brand-1); }
+.price-badge { align-self: flex-start; font-size: 0.8rem; font-weight: 700; color: var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft); border-radius: 999px; padding: 2px 10px; margin-bottom: 10px; }
+.vp-doc .price-card h3 { margin: 0 0 6px; font-size: 1.2rem; border: 0; padding: 0; }
+.price-amount { margin: 0 0 10px; font-size: 1.45rem; font-weight: 800; color: var(--bomnal-heading); font-variant-numeric: tabular-nums; }
+.price-vat { font-size: 0.8rem; font-weight: 500; color: var(--vp-c-text-2); }
+.price-desc { margin: 0 0 14px; font-size: 0.95rem; color: var(--vp-c-text-2); line-height: 1.6; }
+.vp-doc .price-card ul { margin: 0 0 18px; padding-left: 1.1em; font-size: 0.93rem; color: var(--vp-c-text-1); }
+.vp-doc .price-card li + li { margin-top: 4px; }
+.price-cta { margin-top: auto; display: inline-block; align-self: flex-start; padding: 9px 20px; border: 0; border-radius: 20px;
+  font-family: inherit; font-size: 0.92rem; font-weight: 600; text-decoration: none; cursor: pointer;
+  background: var(--vp-button-alt-bg); color: var(--vp-button-alt-text); transition: background 0.15s; }
+.price-cta:hover { background: var(--vp-button-alt-hover-bg); color: var(--vp-button-alt-hover-text); }
+.price-cta.primary { background: var(--vp-button-brand-bg); color: var(--vp-button-brand-text); }
+.price-cta.primary:hover { background: var(--vp-button-brand-hover-bg); color: var(--vp-button-brand-hover-text); }
+.contact-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.contact-bar p { margin: 0; }
+.contact-bar .price-cta { margin-top: 0; align-self: center; }
+
+/* 문의 웹폼 (InquiryForm.vue) */
+.inquiry-form { display: grid; gap: 14px 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 16px; }
+.if-field { display: flex; flex-direction: column; gap: 6px; }
+.if-full { grid-column: 1 / -1; }
+.if-field label { font-size: 0.9rem; font-weight: 600; color: var(--bomnal-heading); }
+.if-field em { font-style: normal; color: #b3261e; }
+.if-field small { font-weight: 400; color: var(--vp-c-text-2); }
+.if-field input, .if-field select, .if-field textarea {
+  width: 100%; padding: 10px 12px; border-radius: 10px; font-size: 0.96rem; font-family: inherit;
+  background: var(--vp-c-bg-elv); color: var(--vp-c-text-1); border: 1px solid var(--vp-c-divider); }
+.if-field input:focus, .if-field select:focus, .if-field textarea:focus {
+  outline: 2px solid var(--vp-c-brand-1); outline-offset: 1px; border-color: var(--vp-c-brand-1); }
+.if-file-tip { margin: 0; font-size: 0.88rem; color: var(--vp-c-text-2); line-height: 1.6; }
+.if-agree { background: var(--vp-c-bg-elv); border: 1px solid var(--vp-c-divider); border-radius: 10px; padding: 14px 16px; }
+.if-agree p { margin: 0 0 10px; font-size: 0.86rem; color: var(--vp-c-text-2); line-height: 1.6; }
+.if-check { display: flex; align-items: center; gap: 8px; font-size: 0.92rem; font-weight: 600; color: var(--vp-c-text-1); cursor: pointer; }
+.if-check input { width: 17px; height: 17px; accent-color: var(--vp-c-brand-1); }
+.if-hp { position: absolute; left: -9999px; opacity: 0; pointer-events: none; }
+.if-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.if-submit { padding: 11px 26px; border: 0; border-radius: 22px; font-size: 0.98rem; font-weight: 700; cursor: pointer;
+  background: var(--vp-button-brand-bg); color: var(--vp-button-brand-text); }
+.if-submit:hover:not(:disabled) { background: var(--vp-button-brand-hover-bg); color: var(--vp-button-brand-hover-text); }
+.if-submit:disabled { opacity: 0.6; cursor: wait; }
+.if-reply-note { font-size: 0.88rem; color: var(--vp-c-text-2); }
+.if-status { margin: 4px 0 0; font-size: 0.93rem; font-weight: 600; line-height: 1.6; }
+.if-status.ok { color: var(--vp-c-brand-1); }
+.if-status.err { color: #b3261e; }
+@media (max-width: 640px) { .inquiry-form { grid-template-columns: 1fr; } }
+
+/* 상담하기 모달 팝업 (InquiryModal.vue) */
+.if-modal-backdrop { position: fixed; inset: 0; z-index: 200; display: flex; align-items: center; justify-content: center;
+  padding: 20px; background: rgba(30, 26, 22, 0.58); }
+.if-modal-dialog { width: 100%; max-width: 660px; max-height: calc(100vh - 40px); overflow-y: auto;
+  background: var(--vp-c-bg); color: var(--vp-c-text-1); border: 1px solid var(--vp-c-divider);
+  border-radius: 18px; padding: 24px 28px 28px; box-shadow: 0 20px 48px rgba(0, 0, 0, 0.22); }
+.if-modal-dialog.dragging { user-select: none; }
+.if-modal-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px;
+  padding-bottom: 14px; border-bottom: 1px solid var(--vp-c-divider); cursor: grab; touch-action: none; }
+.if-modal-dialog.dragging .if-modal-head { cursor: grabbing; }
+.if-modal-head h2 { margin: 0 0 4px; font-size: 1.35rem; font-weight: 800; color: var(--bomnal-heading); }
+.if-modal-head p { margin: 0; font-size: 0.92rem; color: var(--vp-c-text-2); }
+.if-modal-close { flex: 0 0 auto; width: 36px; height: 36px; border: 1px solid var(--vp-c-divider); border-radius: 50%;
+  background: var(--vp-c-bg-soft); color: var(--bomnal-heading); font-size: 1.4rem; line-height: 1; cursor: pointer; }
+.if-modal-close:hover { background: var(--vp-c-default-soft); }
+@media (max-width: 640px) { .if-modal-dialog { padding: 18px 18px 22px; } }
+.work-note { background: var(--vp-c-bg-soft); border: 1px solid var(--vp-c-divider); border-radius: 12px; padding: 18px 22px; margin: 0 0 28px; }
+.work-note strong { display: block; color: var(--bomnal-heading); margin-bottom: 6px; }
+.work-note p { margin: 0; font-size: 0.95rem; color: var(--vp-c-text-2); line-height: 1.7; }
+
+/* 한눈에 보기(/services) 상황별 카드 & 서비스 목록 */
+.quick-grid, .svc-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); margin: 16px 0 28px; }
+.quick-card, .svc-card { display: flex; flex-direction: column; gap: 8px; padding: 20px 22px; border-radius: 14px;
+  background: var(--vp-c-bg-elv); border: 1px solid var(--vp-c-divider); text-decoration: none; color: inherit; transition: border-color 0.2s; }
+.quick-card:hover, a.svc-card:hover { border-color: var(--vp-c-brand-1); }
+.quick-card strong { font-size: 1.05rem; color: var(--bomnal-heading); line-height: 1.45; }
+.quick-card span:last-child { font-size: 0.92rem; color: var(--vp-c-text-2); line-height: 1.6; }
+.svc-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.svc-tag { display: inline-block; align-self: flex-start; font-size: 0.78rem; font-weight: 700;
+  color: var(--vp-c-brand-1); background: var(--vp-c-brand-soft); border-radius: 999px; padding: 2px 10px; }
+.svc-status { font-size: 0.78rem; font-weight: 600; color: var(--vp-c-text-2); }
+.svc-status.planned { color: var(--vp-c-text-3); }
+.vp-doc .svc-card h3 { margin: 4px 0 0; font-size: 1.12rem; border: 0; padding: 0; }
+.svc-card p { margin: 0; font-size: 0.93rem; color: var(--vp-c-text-2); line-height: 1.65; }
+.svc-card.muted { background: var(--vp-c-bg-soft); }
