@@ -1,7 +1,7 @@
 ---
 title: 앱 - 직접 만들어 무료로 나눕니다
 outline: false
-description: 봄날웍스가 직접 만들어 쓰는 작은 프로그램. 폰과 맞춰지는 스티커 메모 '봄날 메모'를 윈도우·리눅스용으로 무료로 받을 수 있습니다.
+description: 봄날웍스가 직접 만들어 쓰는 무료 PC 프로그램. 바탕화면 스티커 메모 '봄날 메모'(윈도우·리눅스)와 Claude·Gemini 사용량 데스크톱 펫 'ClaudePet'(윈도우)을 바로 받을 수 있습니다.
 ---
 
 # 앱 · 직접 만들어 무료로 나눕니다
@@ -16,12 +16,24 @@ description: 봄날웍스가 직접 만들어 쓰는 작은 프로그램. 폰과
       <p class="book-for">바탕화면 스티커 메모 · 윈도우 · 리눅스 민트 · 무료</p>
       <p>바탕화면에 붙여 두는 메모입니다. 더블클릭하면 작은 정사각형으로 접히고 핀을 누르면 다른 창 위에 늘 떠 있습니다. 메모 한 장이 글 파일 하나라서 폴더를 폰과 맞춰 두면 폰에서도 같은 메모를 열어 씁니다. 리눅스 민트로 옮긴 첫날 만들었습니다.</p>
       <p class="buy-links"><a href="/files/app/BomnalMemo.exe" download>윈도우용 받기</a> <a href="/files/app/bommemo-linux.zip" download>리눅스 민트용 받기 (zip)</a></p>
-      <p class="price-note">윈도우 PC와 리눅스 민트 22.3(시나몬)에서 직접 써 보고 확인했습니다</p>
+      <p class="price-note">윈도우 PC와 리눅스 민트 22.3(시나몬)에서 직접 써 보고 확인했습니다 · <a href="#bommemo">사용법 보기 ↓</a></p>
+    </div>
+  </div>
+  <div class="book" id="claudepet">
+    <img src="/images/app/claudepet-128.png" alt="ClaudePet 고양이 캐릭터" width="128" height="128" loading="lazy" decoding="async" style="image-rendering: pixelated; object-fit: contain; background: var(--vp-c-bg-soft); padding: 12px;">
+    <div>
+      <h3>ClaudePet (v1.3)</h3>
+      <p class="book-for">Claude · Gemini(Antigravity) 사용량 데스크톱 펫 · 윈도우 · 무료</p>
+      <p>고양이·강아지·펭귄·거북이 캐릭터가 작업표시줄 위를 걸어 다니며 Claude Code와 Gemini(Antigravity)의 5시간·주간 사용량을 배에 %로 보여 줍니다. 클릭 한 번으로 Claude와 Gemini를 오가고, 더블클릭하면 초기화 남은 시각과 상세 패널이 열립니다.</p>
+      <p class="buy-links"><a href="/files/app/ClaudePet.exe" download>윈도우용 받기 (약 36MB)</a> <a href="/blog/2026-12-07-claudepet-gemini">자세한 소개 글 →</a></p>
+      <p class="price-note">설치 없이 바로 실행 · 자동 업데이트 지원 · <a href="#claudepet-guide">사용법·주의사항 ↓</a></p>
     </div>
   </div>
 </div>
 
-## 할 수 있는 것
+## 봄날 메모 사용법 {#bommemo}
+
+### 할 수 있는 것
 
 - 띠를 끌어 옮기고 더블클릭하면 정사각형으로 접힙니다. 접힌 메모에 마우스를 올리면 내용 앞부분이 보입니다.
 - 접힌 크기는 작게·보통·크게 중에서 고릅니다. 크게는 보통 메모 4장 자리를 꼭 채워서 섞어 꾸미기 좋습니다. 메모 우클릭으로 한 장씩, 알림 영역의 '봄' 아이콘으로 모든 메모를 한꺼번에 바꿉니다.
@@ -93,3 +105,26 @@ description: 봄날웍스가 직접 만들어 쓰는 작은 프로그램. 폰과
 ## 버그 알리기
 
 - 이상한 점이 있으면 우클릭 → **버그 알리기**로 알려 주세요. 메일 제목에 `[봄날메모]`가 붙어 있으면 따로 모아 봅니다.
+
+---
+
+## ClaudePet 사용법 {#claudepet-guide}
+
+### 할 수 있는 것
+
+- **Claude · Gemini 클릭 전환**: 펫을 한 번 누르면 Claude(주황 `C`) ↔ Gemini(파랑 `G`) 사용량이 바로 바뀝니다. 3분마다 사용량을 새로 읽습니다.
+- **사용량과 초기화 시각**: 배에 5시간 구간 사용량(%)과 초기화까지 남은 시간이 표시되고, 목도리 색이 사용량에 따라 바뀝니다(50% 미만 파랑 · 80% 미만 주황 · 80% 이상 빨강).
+- **컨텍스트 게이지 (Claude)**: 발밑 게이지로 지금 쓰는 Claude Code 창의 컨텍스트 사용량을 보여 주며, 80%를 넘으면 새 창 권장 표시가 뜹니다.
+- **상세 패널과 캐릭터 4종**: 더블클릭하면 상세 패널이 열리고, 우클릭 메뉴에서 캐릭터(고양이·강아지·펭귄·거북이), 걷기 켜기/끄기, 업데이트 확인을 고를 수 있습니다.
+
+### 쓰기 전에 필요한 것
+
+- **Claude 사용량**: 이 PC에서 Claude Code에 로그인되어 있어야 합니다.
+- **Gemini 사용량**: Antigravity CLI(`agy`)가 설치되어 있어야 합니다. PowerShell에서 `irm https://antigravity.google/cli/install.ps1 | iex`로 설치합니다.
+- 처음 실행할 때 "Windows의 PC 보호" 창이 뜨면 **추가 정보 → 실행**을 누릅니다(개인 프로그램이라 코드 서명이 없습니다).
+
+### 알고 쓰셔야 할 것 · 개인 정보
+
+- Claude 사용량은 PC에 저장된 Claude Code 로그인 정보로 Anthropic에 직접 조회합니다. 공식 공개 API가 아니므로 Anthropic 쪽 변경에 따라 동작이 멈출 수 있습니다. 개인 용도로만 써 주세요.
+- 사용량과 로그인 정보는 봄날웍스 서버로 보내지 않습니다. 켤 때와 하루 한 번 새 버전 파일만 확인합니다. 자세한 내용은 [개인정보처리방침](/privacy#claudepet-pc-앱)에 있습니다.
+- 버그 제보는 `contact@bomnalworks.com`으로 알려 주세요.

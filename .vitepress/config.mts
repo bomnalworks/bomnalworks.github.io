@@ -18,6 +18,7 @@ const scheduled = readdirSync(blogDir)
   .map((f) => `blog/${f}`)
 
 const PLAY_URL = 'https://play.bomnalworks.com/'   // 패밀리 사이트 (메뉴와 푸터)
+const SEO_URL = 'https://seo.bomnalworks.com/'     // 무료 도구 (SEO·검색등록 진단)
 
 // 방문 통계(Google 애널리틱스 4). play.bomnalworks.com 과 같은 측정 ID - 보고서에서 '호스트 이름'으로 두 사이트를 나눠 본다.
 // 쪽을 옮길 때(SPA)의 페이지 조회는 GA4 웹 스트림의 '향상된 측정 - 브라우저 기록 이벤트 기반 페이지 변경'이 센다.
@@ -61,11 +62,18 @@ export default defineConfig({
   themeConfig: {
     siteTitle: '봄날웍스',
     logo: { light: '/logo/symbol.svg', dark: '/logo/symbol-ivory.svg', alt: '' },
-    // 손 · 책 · 앱 · 놀이 (BRAND.md 1장 브랜드 구조) + 블로그(기록)
+    // 손 · 책 · 앱 · 도구 · 놀이 + 블로그(기록) (BRAND.md 1·6장)
     nav: [
       { text: '손', link: '/work', activeMatch: '^/work' },
       { text: '책', link: '/books', activeMatch: '^/books' },
       { text: '앱', link: '/app', activeMatch: '^/app' },
+      {
+        text: '도구',
+        items: [
+          { text: '무료 SEO · 검색등록 진단', link: SEO_URL },
+          { text: '전체 한눈에 보기', link: '/services' }
+        ]
+      },
       { text: '놀이', link: PLAY_URL },
       { text: '기록', link: '/blog/', activeMatch: '^/blog/' }
     ],
@@ -75,7 +83,7 @@ export default defineConfig({
     returnToTopLabel: '맨 위로',
     sidebarMenuLabel: '메뉴',
     footer: {
-      message: `작게 만들고, 숫자 그대로 적습니다.<br>봄날의곰 (Bomnal Works) · 사업자등록번호 264-01-02496 · contact@bomnalworks.com<br><a href="/services">한눈에 보기</a> · <a href="${PLAY_URL}">봄날 운세 오락실</a> · <a href="/privacy">개인정보처리방침</a><br>소식 · <a href="https://www.threads.com/@bomnalworks">스레드</a> · <a href="https://www.instagram.com/bomnalworks/">인스타그램</a> · <a href="https://www.facebook.com/profile.php?id=61596834332851">페이스북</a>`,
+      message: `작게 만들고, 숫자 그대로 적습니다.<br>봄날의곰 (Bomnal Works) · 사업자등록번호 264-01-02496 · contact@bomnalworks.com<br><a href="/services">한눈에 보기</a> · <a href="${SEO_URL}">무료 SEO 진단</a> · <a href="${PLAY_URL}">봄날 운세 오락실</a> · <a href="/privacy">개인정보처리방침</a><br>소식 · <a href="https://www.threads.com/@bomnalworks">스레드</a> · <a href="https://www.instagram.com/bomnalworks/">인스타그램</a> · <a href="https://www.facebook.com/profile.php?id=61596834332851">페이스북</a>`,
       copyright: '© 2026 Bomnal Works'
     },
     // 테마 컴포넌트가 읽는 값

@@ -66,10 +66,10 @@ description: 봄날웍스의 0원 홈페이지 제작·전자책·무료 PC 프�
     <h3>봄날 메모</h3>
     <p>바탕화면에 접어 두는 스티커 메모. 윈도우·리눅스 민트 지원, 서버 전송 없이 내 PC 폴더에 저장합니다.</p>
   </a>
-  <a class="svc-card" href="/blog/2026-12-07-claudepet-gemini">
+  <a class="svc-card" href="/app#claudepet">
     <div class="svc-head"><span class="svc-tag">앱</span><span class="svc-status">무료</span></div>
     <h3>ClaudePet</h3>
-    <p>Claude·Gemini 사용량을 바탕화면에서 바로 보는 윈도우 위젯. 로그인 정보는 외부 서버로 보내지 않습니다.</p>
+    <p>Claude·Gemini 사용량을 바탕화면에서 바로 보는 윈도우 데스크톱 펫. 로그인 정보는 외부 서버로 보내지 않습니다.</p>
   </a>
   <a class="svc-card" href="https://play.bomnalworks.com/">
     <div class="svc-head"><span class="svc-tag">놀이</span><span class="svc-status">무료</span></div>
