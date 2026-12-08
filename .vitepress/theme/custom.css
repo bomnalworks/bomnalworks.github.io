@@ -68,9 +68,13 @@
   --vp-button-alt-hover-text: #ede6da;
 }
 
-/* 헤더: 곰 심볼 + 봄날웍스, 메뉴는 손 · 책 · 놀이 · 기록 */
-.VPNavBarTitle .title { font-weight: 800; letter-spacing: -0.01em; color: var(--bomnal-heading); }
+/* 헤더: 3개 사이트(bomnalworks · seo · play) 공통 치수 — 높이 64px · 로고 30px · 제목 16px(800) · 메뉴 14px(600) */
+.VPNavBar { background: var(--vp-c-bg) !important; border-bottom: 1px solid var(--vp-c-divider); }
+.VPNavBar .content-body { background: var(--vp-c-bg) !important; }
+.VPNavBar .container { max-width: 1152px !important; }
+.VPNavBarTitle .title { font-size: 16px; font-weight: 800; letter-spacing: -0.01em; color: var(--bomnal-heading); }
 .VPNavBarTitle .logo { height: 30px; width: 30px; }
+.VPNavBarMenuLink, .VPNavBarMenuGroup .button { font-size: 14px !important; font-weight: 600 !important; }
 
 /* 숫자는 칸을 맞춘다 - 시간·비용·조회수 같은 기록 */
 .vp-doc table, .num, .post-meta { font-variant-numeric: tabular-nums; }
