@@ -21,6 +21,11 @@ description: 봄날웍스의 0원 홈페이지 제작·전자책·무료 PC 프�
     <strong>홈페이지 세팅·리뉴얼·업무 시스템을 맡기고 싶다면</strong>
     <span>0원 세팅 15만 원 · 신규 30만 원 · 기업 50만 원(VAT 별도·도메인 포함), 상시 서버·DB는 별도 협의</span>
   </a>
+  <a class="quick-card" href="https://seo.bomnalworks.com/">
+    <span class="svc-tag">도구 · 무료</span>
+    <strong>내 홈페이지 검색 등록·SEO 상태를 확인하고 싶다면</strong>
+    <span>주소만 넣으면 12가지 SEO·검색등록 항목 진단과 JSON-LD 코드 생성까지 0원</span>
+  </a>
   <a class="quick-card" href="/app">
     <span class="svc-tag">앱 · 무료 PC 도구</span>
     <strong>회원가입 없이 바로 쓰는 작은 프로그램이 필요하다면</strong>
@@ -51,6 +56,11 @@ description: 봄날웍스의 0원 홈페이지 제작·전자책·무료 PC 프�
     <h3>어르신 색칠공부 도안 · 페이퍼백</h3>
     <p>큰 그림과 굵은 선 A4 도안 30장(3,900원)과 미국 아마존 종이책 1·2권($9.99).</p>
   </a>
+  <a class="svc-card" href="https://seo.bomnalworks.com/">
+    <div class="svc-head"><span class="svc-tag">도구</span><span class="svc-status">무료</span></div>
+    <h3>봄날 SEO · 검색등록 진단</h3>
+    <p>홈페이지 주소만 넣으면 HTTPS, 메타태그, SNS 공유 카드, robots.txt, 사이트맵, 구글·네이버 소유확인, JSON-LD를 바로 점검합니다.</p>
+  </a>
   <a class="svc-card" href="/app">
     <div class="svc-head"><span class="svc-tag">앱</span><span class="svc-status">무료</span></div>
     <h3>봄날 메모</h3>
@@ -78,11 +88,6 @@ description: 봄날웍스의 0원 홈페이지 제작·전자책·무료 PC 프�
 <p class="lead">직접 검증을 마친 뒤 하나씩 공개합니다.</p>
 
 <div class="svc-grid">
-  <div class="svc-card muted">
-    <div class="svc-head"><span class="svc-tag">도구</span><span class="svc-status planned">준비 중</span></div>
-    <h3>무료 SEO · 검색등록 진단</h3>
-    <p>홈페이지 주소만 넣으면 메타태그, robots.txt, 사이트맵, 네이버·구글 검색 등록 상태와 JSON-LD 코드를 점검해 주는 무료 도구입니다.</p>
-  </div>
   <div class="svc-card muted">
     <div class="svc-head"><span class="svc-tag">템플릿</span><span class="svc-status planned">준비 중</span></div>
     <h3>업종별 0원 홈페이지 템플릿</h3>

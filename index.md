@@ -49,6 +49,11 @@ hero:
 </div>
 
 <div class="home-hub">
+  <a class="hub-item" href="https://seo.bomnalworks.com/">
+    <span class="svc-tag">도구 · 무료</span>
+    <strong>무료 SEO · 검색등록 진단</strong>
+    <span>주소만 넣으면 12가지 SEO 점검과 JSON-LD 생성</span>
+  </a>
   <a class="hub-item" href="/app">
     <span class="svc-tag">앱 · 무료</span>
     <strong>봄날 메모 · ClaudePet</strong>
@@ -61,8 +66,8 @@ hero:
   </a>
   <a class="hub-item hub-all" href="/services">
     <span class="svc-tag">모아보기</span>
-    <strong>운영 중 · 준비 중 전체 보기 →</strong>
-    <span>책·외주·앱·놀이·곧 열리는 무료 도구까지 한곳에</span>
+    <strong>전체 한눈에 보기 →</strong>
+    <span>책·외주·도구·앱·놀이까지 한곳에</span>
   </a>
 </div>
 

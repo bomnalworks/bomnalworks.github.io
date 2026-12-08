@@ -1,17 +1,17 @@
 ---
 title: 개인정보처리방침
-description: 봄날웍스(bomnalworks.com)와 봄날 운세 오락실(play.bomnalworks.com)이 무엇을 받고, 어디에 두고, 언제 지우는지 적었습니다.
+description: 봄날웍스(bomnalworks.com), 봄날 운세 오락실(play.bomnalworks.com), 봄날 SEO 진단(seo.bomnalworks.com)이 무엇을 받고, 어디에 두고, 언제 지우는지 적었습니다.
 ---
 
 # 개인정보처리방침
 
-봄날의곰(Bomnal Works, 이하 "봄날웍스")은 `bomnalworks.com`과 `play.bomnalworks.com`(봄날 운세 오락실)을 운영합니다. 두 사이트 모두 **회원가입이 없고**, 꼭 필요한 것만 받습니다. 무엇을 받고, 어디에 두고, 언제 지우는지 아래에 적었습니다.
+봄날의곰(Bomnal Works, 이하 "봄날웍스")은 `bomnalworks.com`, `play.bomnalworks.com`(봄날 운세 오락실), `seo.bomnalworks.com`(봄날 SEO 진단)을 운영합니다. 세 사이트 모두 **회원가입이 없고**, 꼭 필요한 것만 받습니다. 무엇을 받고, 어디에 두고, 언제 지우는지 아래에 적었습니다.
 
 ## 한눈에
 
 - 회원가입이 없고, 문의 양식이나 메일로 직접 보내실 때만 연락처와 내용을 받습니다.
-- 토정비결 생년월일과 게임 기록은 **이용자의 브라우저 안에만** 저장하고, 봄날웍스 서버로 보내지 않습니다.
-- 두 사이트 모두 방문 통계를 위해 Google 애널리틱스 쿠키를 씁니다.
+- 토정비결 생년월일, 게임 기록, SEO 진단 화면의 JSON-LD 입력 내용은 **이용자의 브라우저 안에만** 머물고 봄날웍스 서버로 보내지 않습니다.
+- 세 사이트 모두 방문 통계를 위해 Google 애널리틱스 쿠키를 씁니다.
 - 광고가 실리는 페이지에서는 광고 업체(Google, 쿠팡)가 쿠키를 쓸 수 있습니다. 끄는 방법은 [쿠키와 광고](#쿠키와-광고)에 있습니다.
 
 ## 받는 정보와 쓰는 곳
@@ -22,9 +22,10 @@ description: 봄날웍스(bomnalworks.com)와 봄날 운세 오락실(play.bomna
 | 홈페이지 문의 양식으로 보낼 때 | 이름 또는 상호, 이메일, 문의 내용, 상담 유형 (선택: 연락처, 참고 링크) | 문의 답변, 견적·작업 진행 | 문의 처리가 끝나면 삭제. 계약을 맺은 경우에는 거래 기록을 세법이 정한 기간(5년) 동안 보관 |
 | 명예의 전당에 이니셜을 남길 때 (오락실) | 이니셜 영문·숫자 3글자, 점수(단계 게임은 통과 단계와 걸린 시간), 날짜 | 게임별·리그별 1~5등 순위표 표시. 단계 게임(화살·물감)은 처음 남긴 뒤로 단계를 깰 때마다 같은 이니셜 기록을 고쳐 씀 | 순위 밖으로 밀려나면 바로 지워짐. 뱀 게임 "오늘의 판" 순위는 사흘 뒤 지워짐 |
 | 명예의 전당에 올릴 때 (오락실) | 접속 IP 주소 | 짧은 시간에 너무 많이 올리는 것을 막음 | 서버 메모리에만 1분 동안. 저장하지 않음 |
-| 두 사이트의 페이지를 볼 때 | 쿠키, 들어온 경로, 본 페이지, 기기·브라우저 종류, 대략의 지역 | 방문 통계 (Google 애널리틱스, IP 익명화 사용) | Google 애널리틱스의 보관 기간 설정에 따름 |
+| 무료 SEO 진단을 실행할 때 (`seo.`) | 검사하려고 입력한 홈페이지 주소, 접속 IP 주소 | 대상 페이지·robots.txt·사이트맵·llms.txt를 1회 조회해 진단 결과 반환, 분당 10회 속도 제한 | 입력한 주소는 응답 즉시 버림(미저장). IP 주소는 서버 메모리에만 1분 동안. 저장하지 않음 |
+| 세 사이트의 페이지를 볼 때 | 쿠키, 들어온 경로, 본 페이지, 기기·브라우저 종류, 대략의 지역 | 방문 통계 (Google 애널리틱스, IP 익명화 사용) | Google 애널리틱스의 보관 기간 설정에 따름 |
 
-오락실 통계에는 "게임을 시작했다·끝냈다" 같은 사건 이름만 보내고, **점수·조작·생년월일은 보내지 않습니다.**
+오락실과 SEO 진단 통계에는 "게임을 시작했다·끝냈다", "진단을 실행했다" 같은 사건 이름만 보내고, **점수·조작·생년월일·입력한 홈페이지 주소는 보내지 않습니다.**
 
 ## 브라우저에만 저장하는 것
 
@@ -35,6 +36,7 @@ description: 봄날웍스(bomnalworks.com)와 봄날 운세 오락실(play.bomna
 - 오락실에서 고른 화면 언어 (다음에 오면 그 언어 페이지로 열려고)
 - 지난번 명예의 전당에 쓴 이니셜 (다음에 미리 채우려고), 단계 게임에서 이니셜을 남긴 판 (그 뒤로 기록을 고쳐 쓰려고)
 - 단계 게임 순위용 기록: 1단계부터 이어 온 단계와 걸린 시간
+- SEO 진단(`seo.bomnalworks.com`)에서 고른 화면 밝기 설정(밝게·어둡게)
 
 브라우저 설정에서 이 사이트의 데이터(쿠키 및 사이트 데이터)를 지우면 모두 사라집니다.
 
@@ -100,7 +102,7 @@ Google 애널리틱스가 쿠키로 방문을 셉니다. 브라우저에서 쿠�
 | 서비스 | 하는 일 | 거치는 정보 |
 |---|---|---|
 | GitHub (GitHub Pages) | 두 사이트 호스팅, 봄날 메모·ClaudePet 프로그램 파일 배포와 업데이트 확인 | 접속 기록(IP 주소, 브라우저 정보, 앱 이름과 버전) |
-| Cloudflare | 도메인 연결, 메일 전달, 명예의 전당 서버 | 접속 기록, 문의 메일, 이니셜·점수·날짜 |
+| Cloudflare | 도메인 연결, 메일 전달, 명예의 전당 서버, SEO 진단 사이트 호스팅·진단 요청 처리 | 접속 기록, 문의 메일, 이니셜·점수·날짜, SEO 진단 요청 주소(미저장) |
 | Google (Gmail) | 문의 메일 보관 | 문의 메일 |
 | Web3Forms | 홈페이지 문의 양식 전송 (연동 키 설정 시) | 입력한 이름·상호, 이메일, 문의 내용, 상담 유형 (선택: 연락처, 참고 링크) |
 | Google (애널리틱스, 애드센스) | 방문 통계, 광고 | 쿠키, 방문 정보 |
@@ -150,17 +152,18 @@ Google 애널리틱스가 쿠키로 방문을 셉니다. 브라우저에서 쿠�
 - 2026년 12월 7일: 봄날 메모·ClaudePet 프로그램 파일을 GitHub 대신 이 사이트에서 배포, ClaudePet(PC 앱) 절 추가, 빠져 있던 '다른 곳에 맡기는 일' 제목 복구
 - 2026년 12월 7일: 봄날 메모(윈도우)·ClaudePet에 업데이트 확인을 넣으며, 켤 때와 하루 한 번 bomnalworks.com의 버전 파일을 받는 것과 그 접속 기록을 적음
 - 2026년 12월 8일: 홈페이지 문의 양식(Web3Forms 연동) 추가에 따라 받는 정보와 '다른 곳에 맡기는 일' 표를 고침
+- 2026년 12월 8일: 봄날 SEO 진단(`seo.bomnalworks.com`) 공개에 따라 사이트 목록, 진단 URL 임시 조회·IP 속도 제한·화면 밝기 저장을 적음
 
 ## For visitors outside Korea (English) {#english}
 
 A short English summary of the policy above. If anything differs, the Korean text prevails.
 
-- **Who we are**: Bomnal Works (봄날의곰), a small business in Korea, runs bomnalworks.com and Bomnal Arcade (play.bomnalworks.com, with English pages under /en/). Contact: contact@bomnalworks.com.
+- **Who we are**: Bomnal Works (봄날의곰), a small business in Korea, runs bomnalworks.com, Bomnal Arcade (play.bomnalworks.com, with English pages under /en/) and Bomnal SEO Checker (seo.bomnalworks.com). Contact: contact@bomnalworks.com.
 - **No sign-up**: there are no accounts. We only receive contact details and your message if you choose to email us or submit the inquiry form on bomnalworks.com.
 - **Stored only in your browser**: game records and progress, mode and sound settings, the language you picked, the initials you last used, and your stage-game progress for the rankings (stages cleared in a row from stage 1 and time taken). We can't see any of it. Clearing this site's data in your browser deletes it.
 - **Hall of Fame**: only if you choose to submit, we store your initials (up to 3 letters or digits), score (for stage games, the stage reached and time taken) and date, to show the top 5 per game and league. In stage games (Arrows, Pour) the same initials' record is updated as you clear more stages. Entries are deleted as soon as they drop out of the top 5; the Snake "daily board" is deleted after 3 days. Your IP address is kept in server memory for 1 minute to stop spam and is never saved.
 - **Sharing a result**: the result image is made in your browser and goes only to the app you choose. It is not sent to our servers.
 - **Analytics**: we use Google Analytics cookies, with IP anonymization, to count visits. We send event names such as "started" or "cleared", never your scores or moves. You can block cookies or use Google's [opt-out add-on](https://tools.google.com/dlpage/gaoptout); the games work the same either way.
 - **Ads**: the English pages have no ads. Korean pages may show Coupang Partners banners.
-- **Service providers**: GitHub (hosting), Cloudflare (domain, email forwarding, Hall of Fame server), Google (email, analytics) and Web3Forms (inquiry form delivery, when enabled) handle data for us. All are US companies.
+- **Service providers**: GitHub (hosting), Cloudflare (domain, email forwarding, Hall of Fame server, SEO checker hosting/proxy), Google (email, analytics) and Web3Forms (inquiry form delivery, when enabled) handle data for us. All are US companies.
 - **Your rights**: email contact@bomnalworks.com to see, correct or delete your data, or to remove your Hall of Fame initials. We reply within 10 days.
