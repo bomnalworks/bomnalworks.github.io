@@ -68,13 +68,39 @@
   --vp-button-alt-hover-text: #ede6da;
 }
 
-/* 헤더: 3개 사이트(bomnalworks · seo · play) 공통 치수 — 높이 64px · 로고 30px · 제목 16px(800) · 메뉴 14px(600) */
-.VPNavBar { background: var(--vp-c-bg) !important; border-bottom: 1px solid var(--vp-c-divider); }
-.VPNavBar .content-body { background: var(--vp-c-bg) !important; }
-.VPNavBar .container { max-width: 1152px !important; }
-.VPNavBarTitle .title { font-size: 16px; font-weight: 800; letter-spacing: -0.01em; color: var(--bomnal-heading); }
-.VPNavBarTitle .logo { height: 30px; width: 30px; }
-.VPNavBarMenuLink, .VPNavBarMenuGroup .button { font-size: 14px !important; font-weight: 600 !important; }
+/* 공통 상단 헤더 (BomnalHeader.vue) — bomnalworks · seo · play 3개 사이트 픽셀 완전 통일
+   높이 64px · 최대 폭 1200px · 좌우 24px · 로고 30px · 제목 16px(800) · 메뉴 14px(600) */
+.VPNav { display: none !important; }
+.VPContent { padding-top: 0 !important; }
+.VPHome { padding-top: 24px !important; }
+.VPHero .container { max-width: 1200px !important; }
+.VPFooter .container { max-width: 1200px !important; }
+
+.bm-header { position: sticky; top: 0; z-index: 40; border-bottom: 1px solid var(--vp-c-divider); background: var(--vp-c-bg); }
+.bm-header-inner { max-width: 1200px; min-height: 64px; margin: 0 auto; padding: 8px 24px;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; }
+.bm-brand-wrap { display: inline-flex; align-items: center; gap: 6px; }
+.bm-brand { display: inline-flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 800; letter-spacing: -0.01em;
+  color: var(--bomnal-heading); text-decoration: none; }
+.bm-brand:hover { color: var(--vp-c-brand-1); text-decoration: none; }
+.bm-brand img { width: 30px; height: 30px; display: block; }
+.bm-brand-sub { font-size: 14px; font-weight: 600; color: var(--vp-c-text-2); text-decoration: none; }
+.bm-brand-sub:hover { color: var(--vp-c-brand-1); text-decoration: none; }
+.bm-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; font-size: 14px; }
+.bm-nav a { color: var(--vp-c-text-1); font-weight: 600; text-decoration: none; }
+.bm-nav a:hover, .bm-nav a.on { color: var(--vp-c-brand-1); }
+.bm-nav a.on { font-weight: 700; }
+.bm-theme-btn { border: 1px solid var(--vp-c-divider); background: var(--vp-c-bg-alt); color: var(--vp-c-text-1);
+  border-radius: 999px; padding: 4px 12px; font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.bm-theme-btn:hover { border-color: var(--vp-c-brand-1); color: var(--vp-c-brand-1); }
+
+/* 본문 컨테이너 폭을 헤더·seo·play와 동일한 1200px(좌우 24px)로 통일 */
+.VPDoc { padding: 32px 24px 80px !important; }
+.VPDoc .container { max-width: 1200px !important; margin: 0 auto !important; }
+.VPDoc:not(.has-sidebar) .content { max-width: 100% !important; padding: 0 !important; }
+.VPDoc.has-aside .content-container { max-width: 100% !important; }
+.VPDoc:not(.has-aside) .content-container { max-width: 100% !important; }
+.VPDoc .aside { padding-left: 32px !important; }
 
 /* 숫자는 칸을 맞춘다 - 시간·비용·조회수 같은 기록 */
 .vp-doc table, .num, .post-meta { font-variant-numeric: tabular-nums; }
@@ -85,7 +111,7 @@
 .vp-doc figcaption, .vp-doc .cap { display: block; margin-top: 6px; font-size: 0.875rem; color: var(--vp-c-text-2); }
 .VPFooter .message { word-break: keep-all; }
 
-.home-section { max-width: 1152px; margin: 0 auto; padding: 48px 24px 0; }
+.home-section { max-width: 1200px; margin: 0 auto; padding: 48px 24px 0; }
 .home-section h2 { font-size: 1.5rem; font-weight: 700; margin-bottom: 8px; border: 0; padding: 0; }
 .home-section p.lead { color: var(--vp-c-text-2); margin: 0 0 20px; }
 .home-steps { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); padding: 0; margin: 0; list-style: none; counter-reset: step; }
