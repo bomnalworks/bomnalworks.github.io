@@ -143,12 +143,21 @@
 .home-section .vp-doc h2, .home-section h2 { border-top: 0; margin-top: 0; padding-top: 0; }
 .home-contact .contact-tip { margin: 12px 0 0; font-size: 0.9rem; color: var(--vp-c-text-2); }
 
-/* 구매 버튼 (전자책 소개 글) */
-.vp-doc .buy-links { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0; }
-.vp-doc .buy-links a, .vp-doc .buy-links span, .path .path-go { padding: 10px 22px; border-radius: 20px; font-weight: 600; text-decoration: none; }
+/* 모든 사이트 CTA 버튼(책·앱 받기 · 홈 카드 · 상담하기 · 상담 보내기) 크기·두께·글꼴 완전 통일 */
+.vp-doc .buy-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 16px 0 0; }
+.vp-doc .buy-links a,
+.vp-doc .buy-links span,
+.path .path-go,
+.price-cta,
+.if-submit {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 9px 20px; border: 0; border-radius: 999px;
+  font-family: inherit; font-size: 15px; font-weight: 600; line-height: 1.4;
+  text-decoration: none; cursor: pointer; transition: background 0.15s, opacity 0.15s;
+}
 .vp-doc .buy-links a, .path .path-go { background: var(--vp-button-brand-bg); color: var(--vp-button-brand-text); }
-.vp-doc .buy-links a:hover, .path .path-go:hover { background: var(--vp-button-brand-hover-bg); color: var(--vp-button-brand-hover-text); }
-.vp-doc .buy-links span { background: var(--vp-c-default-soft); color: var(--vp-c-text-2); }
+.vp-doc .buy-links a:hover, .path .path-go:hover { background: var(--vp-button-brand-hover-bg); color: var(--vp-button-brand-hover-text); text-decoration: none; }
+.vp-doc .buy-links span { background: var(--vp-c-default-soft); color: var(--vp-c-text-2); cursor: default; }
 
 /* 홈 - 두 갈래(책 / 손) 고르기. 방문자가 3초 안에 "직접 할까, 맡길까"를 고르게 */
 .VPHome .VPHero .name, .VPHome .VPHero .name .clip { font-size: 1.15rem; line-height: 1.6; font-weight: 700; letter-spacing: 0.08em; }
@@ -206,12 +215,11 @@
 .price-desc { margin: 0 0 14px; font-size: 0.95rem; color: var(--vp-c-text-2); line-height: 1.6; }
 .vp-doc .price-card ul { margin: 0 0 18px; padding-left: 1.1em; font-size: 0.93rem; color: var(--vp-c-text-1); }
 .vp-doc .price-card li + li { margin-top: 4px; }
-.price-cta { margin-top: auto; display: inline-block; align-self: flex-start; padding: 9px 20px; border: 0; border-radius: 20px;
-  font-family: inherit; font-size: 0.92rem; font-weight: 600; text-decoration: none; cursor: pointer;
-  background: var(--vp-button-alt-bg); color: var(--vp-button-alt-text); transition: background 0.15s; }
-.price-cta:hover { background: var(--vp-button-alt-hover-bg); color: var(--vp-button-alt-hover-text); }
+.price-cta { margin-top: auto; align-self: flex-start;
+  background: var(--vp-button-alt-bg); color: var(--vp-button-alt-text); }
+.price-cta:hover { background: var(--vp-button-alt-hover-bg); color: var(--vp-button-alt-hover-text); text-decoration: none; }
 .price-cta.primary { background: var(--vp-button-brand-bg); color: var(--vp-button-brand-text); }
-.price-cta.primary:hover { background: var(--vp-button-brand-hover-bg); color: var(--vp-button-brand-hover-text); }
+.price-cta.primary:hover { background: var(--vp-button-brand-hover-bg); color: var(--vp-button-brand-hover-text); text-decoration: none; }
 .contact-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
 .contact-bar p { margin: 0; }
 .contact-bar .price-cta { margin-top: 0; align-self: center; }
@@ -235,8 +243,7 @@
 .if-check input { width: 17px; height: 17px; accent-color: var(--vp-c-brand-1); }
 .if-hp { position: absolute; left: -9999px; opacity: 0; pointer-events: none; }
 .if-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
-.if-submit { padding: 11px 26px; border: 0; border-radius: 22px; font-size: 0.98rem; font-weight: 700; cursor: pointer;
-  background: var(--vp-button-brand-bg); color: var(--vp-button-brand-text); }
+.if-submit { background: var(--vp-button-brand-bg); color: var(--vp-button-brand-text); }
 .if-submit:hover:not(:disabled) { background: var(--vp-button-brand-hover-bg); color: var(--vp-button-brand-hover-text); }
 .if-submit:disabled { opacity: 0.6; cursor: wait; }
 .if-reply-note { font-size: 0.88rem; color: var(--vp-c-text-2); }
