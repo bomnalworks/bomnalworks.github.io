@@ -1,8 +1,14 @@
 {
+  "bommemo": {
+    "version": "0.5.1",
+    "url": "https://bomnalworks.com/files/app/BomnalMemo.exe",
+    "sha256": "f80b2ee004ea91a20866510e62b0f8308a14aab901172d10b794047f77af770a",
+    "page": "https://bomnalworks.com/app#bommemo"
+  },
   "claudepet": {
-    "version": "1.3.0",
+    "version": "1.3.1",
     "url": "https://bomnalworks.com/files/app/ClaudePet.exe",
-    "sha256": "9231707711040bb316b886e0833ddcf64b965bb0c0bcc071ccf4cd4ea908a830",
+    "sha256": "89469fbe801ce1c464994113a616c69575e2a1d61737e9985c0362fab7f2b9d3",
     "page": "https://bomnalworks.com/app#claudepet"
   }
 }
