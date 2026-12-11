@@ -21,7 +21,7 @@ description: 0원부터 따라 하는 과정 전자책과 바로 인쇄해 쓰�
       <p class="buy-links"><a href="https://bomnalworks.crekit.io/l/deals/2yoq0rjq" target="_blank" rel="noopener">바로 구매 · 크레킷 10,000원</a></p>
       <p class="price-note">크레킷은 12월 31일까지 특가 · 정가 <span class="num">12,900</span>원 · 회원가입 없이 이메일로 결제하고 바로 PDF를 받습니다.</p>
       <p class="price-note">크몽 · 래피드에서도 팝니다: <a href="https://kmong.com/gig/876729" target="_blank" rel="noopener">크몽</a> · <a href="https://www.latpeed.com/products/-Kr4-" target="_blank" rel="noopener">래피드</a> (각 <span class="num">10,000</span>원)</p>
-      <p class="price-note book-proof">이 사이트도 책과 같은 GitHub Pages에 올려 호스팅비 0원으로 운영하며 드는 돈은 도메인 1년 11.17달러뿐입니다. 책 실습으로 만든 견본은 <a href="https://bomnal-lab.github.io/" target="_blank" rel="noopener">bomnal-lab.github.io</a>에서 볼 수 있습니다.</p>
+      <p class="price-note book-proof">이 사이트도 책과 같은 GitHub Pages에 올려 호스팅비 0원으로 운영하며 드는 돈은 도메인 1년 11.17달러뿐입니다. 책 실습으로 만든 견본은 <a href="https://lab.bomnalworks.com/" target="_blank" rel="noopener">lab.bomnalworks.com</a>에서 볼 수 있습니다.</p>
     </div>
     <div class="book-preview">
       <h4>내지 미리보기</h4>
