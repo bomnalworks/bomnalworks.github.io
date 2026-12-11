@@ -47,6 +47,7 @@ description: 봄날웍스(bomnalworks.com), 봄날 운세 오락실(play.bomnalw
 - 이미지와 글은 봄날웍스 서버로 보내지 않습니다. 이용자가 고른 앱(인스타그램·스레드·페이스북·틱톡·카카오톡 등)이나 저장 위치로만 갑니다.
 - '인스타그램'·'스레드'·'페이스북' 단추는 폰에서는 기기 공유 창을 열고, PC 에서는 이미지를 이용자 기기에 저장한 뒤 그 서비스의 화면을 열 뿐입니다. 함께 올릴 글은 이용자 기기의 클립보드에 복사해 둡니다. 올린 뒤에는 그 서비스의 방침을 따릅니다.
 - 방문 통계에는 '공유 단추를 눌렀다'는 사건 이름만 남기고, 기록 내용은 보내지 않습니다.
+- 봄날 주차장의 공유 링크(친구 도전 링크)에는 주소 끝에 **단계·걸린 시간·도움 쓴 횟수**가 숫자로 붙습니다(예: `?vs=7-423-0`). 이름 같은 개인 정보는 담지 않습니다. 링크를 연 사람의 브라우저가 이 숫자를 읽어 같은 판으로 겨루게 하며, 방문 통계에는 '도전 링크를 열었다·이겼다·졌다'는 사건 이름만 남깁니다.
 
 ## 쿠키와 광고
 
@@ -153,6 +154,7 @@ Google 애널리틱스가 쿠키로 방문을 셉니다. 브라우저에서 쿠�
 - 2026년 12월 7일: 봄날 메모(윈도우)·ClaudePet에 업데이트 확인을 넣으며, 켤 때와 하루 한 번 bomnalworks.com의 버전 파일을 받는 것과 그 접속 기록을 적음
 - 2026년 12월 8일: 홈페이지 문의 양식(Web3Forms 연동) 추가에 따라 받는 정보와 '다른 곳에 맡기는 일' 표를 고침
 - 2026년 12월 8일: 봄날 SEO 진단(`seo.bomnalworks.com`) 공개에 따라 사이트 목록, 진단 URL 임시 조회·IP 속도 제한·화면 밝기 저장(홈·오락실·SEO 진단 공통)을 적음
+- 2026년 12월 11일: 봄날 주차장 친구 도전 링크(링크 주소에 단계·걸린 시간·도움 횟수를 숫자로 담음)를 적음
 
 ## For visitors outside Korea (English) {#english}
 
@@ -162,7 +164,7 @@ A short English summary of the policy above. If anything differs, the Korean tex
 - **No sign-up**: there are no accounts. We only receive contact details and your message if you choose to email us or submit the inquiry form on bomnalworks.com.
 - **Stored only in your browser**: game records and progress, mode and sound settings, the language you picked, the initials you last used, and your stage-game progress for the rankings (stages cleared in a row from stage 1 and time taken). We can't see any of it. Clearing this site's data in your browser deletes it.
 - **Hall of Fame**: only if you choose to submit, we store your initials (up to 3 letters or digits), score (for stage games, the stage reached and time taken) and date, to show the top 5 per game and league. In stage games (Arrows, Pour) the same initials' record is updated as you clear more stages. Entries are deleted as soon as they drop out of the top 5; the Snake "daily board" is deleted after 3 days. Your IP address is kept in server memory for 1 minute to stop spam and is never saved.
-- **Sharing a result**: the result image is made in your browser and goes only to the app you choose. It is not sent to our servers.
+- **Sharing a result**: the result image is made in your browser and goes only to the app you choose. It is not sent to our servers. In Bomnal Parking, the shared link (friend challenge) ends with your level, time and number of helps as plain numbers (e.g. `?vs=7-423-0`), never your name; the friend's browser reads them to set up the same board.
 - **Analytics**: we use Google Analytics cookies, with IP anonymization, to count visits. We send event names such as "started" or "cleared", never your scores or moves. You can block cookies or use Google's [opt-out add-on](https://tools.google.com/dlpage/gaoptout); the games work the same either way.
 - **Ads**: the English pages have no ads. Korean pages may show Coupang Partners banners.
 - **Service providers**: GitHub (hosting), Cloudflare (domain, email forwarding, Hall of Fame server, SEO checker hosting/proxy), Google (email, analytics) and Web3Forms (inquiry form delivery, when enabled) handle data for us. All are US companies.
