@@ -11,7 +11,7 @@ series: 홈페이지 월세 탈출
 
 이 단계는 **선택**입니다. 도메인 값이 1년에 1~2만 원쯤 들고 안 해도 홈페이지는 그대로 잘 돌아갑니다. 도메인을 사는 과정은 [사업자 홈페이지 만들기 1일차](/blog/2026-11-16-domain-mail-github)에 따로 적었습니다. 저는 그때 Cloudflare에서 산 `bomnalworks.com`의 하위 주소 `lab.bomnalworks.com`을 썼습니다.
 
-실습 사이트는 확인이 끝난 뒤 원래 주소로 되돌려 놨습니다. 그래서 지금 [bomnal-lab.github.io](https://bomnal-lab.github.io/)는 예전처럼 열립니다.
+실습 사이트는 확인이 끝난 뒤 원래 주소로 한 번 되돌려 봤고, 12월 11일에 다시 연결했습니다. [bomnal-lab.github.io](https://bomnal-lab.github.io/) 링크는 내 도메인을 연결하든 되돌리든 늘 열립니다. 연결돼 있으면 새 주소로 넘어갑니다.
 
 ## 결론부터
 
