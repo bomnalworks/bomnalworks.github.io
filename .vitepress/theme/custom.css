@@ -164,7 +164,7 @@
 .VPHome .VPHero .text { font-weight: 800; color: var(--bomnal-heading); }
 .VPHome .VPHero .image-src { max-width: 240px; max-height: 240px; }
 .paths { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
-.path, .book { background: var(--vp-c-bg-elv); border: 1px solid var(--vp-c-divider); border-radius: 16px; }
+.path, .book, .home-book { background: var(--vp-c-bg-elv); border: 1px solid var(--vp-c-divider); border-radius: 16px; }
 .path { display: flex; flex-direction: column; padding: 28px; }
 .path .path-tag { display: inline-block; align-self: flex-start; font-size: 0.85rem; font-weight: 700; color: var(--vp-c-brand-1); background: var(--vp-c-brand-soft); border-radius: 999px; padding: 2px 12px; margin-bottom: 12px; }
 .path h3 { font-size: 1.35rem; font-weight: 800; color: var(--bomnal-heading); margin: 0 0 8px; border: 0; padding: 0; }
@@ -190,17 +190,30 @@
 .book .book-for { color: var(--vp-c-text-2); font-size: 0.95rem; margin: 0 0 10px; }
 .book .buy-links { margin: 12px 0 0; }
 .book .price-note { margin: 6px 0 0; font-size: 0.9rem; color: var(--vp-c-text-2); }
-@media (max-width: 560px) { .book { grid-template-columns: 1fr; } .book img { width: 120px; } }
+/* 대표 책: 표지 크게 + 구매 버튼 1개 + 내지 미리보기 (06 판매 보완 계획). 클래스 하나로 써서 아래 모바일 규칙이 그대로 이긴다 */
+.book-main { grid-template-columns: 200px 1fr; border: 2px solid var(--vp-c-brand-1); }
+.book-main > img { width: 200px; }
+.book .book-proof { margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--vp-c-divider); }
+.book-preview { grid-column: 1 / -1; }
+.vp-doc .book-preview h4 { margin: 0 0 12px; font-size: 1rem; color: var(--bomnal-heading); }
+.preview-grid { display: grid; gap: 12px; grid-template-columns: repeat(4, 1fr); }
+.vp-doc .preview-grid a { display: flex; flex-direction: column; gap: 6px; color: var(--vp-c-text-2); font-size: 0.85rem; text-decoration: none; }
+.book .preview-grid img { width: 100%; height: auto; border-radius: 4px; border: 1px solid var(--vp-c-divider); box-shadow: 0 2px 8px rgba(81, 66, 56, 0.08); }
+.vp-doc .preview-grid a:hover img { border-color: var(--vp-c-brand-1); }
+.book-preview .price-note { margin-top: 12px; }
+.book-preview .buy-links { margin: 10px 0 12px; }
+@media (max-width: 560px) { .book { grid-template-columns: 1fr; } .book img { width: 120px; } .preview-grid { grid-template-columns: repeat(2, 1fr); } }
 /* 밝은/어두운 화면에 따라 둘 중 하나만 보이는 그림 (헤더 로고와 같은 방식) */
 .dark .only-light, html:not(.dark) .only-dark { display: none; }
 
-/* 홈 하단 4칸 허브 (도구 · 앱 · 놀이 · 전체 보기) */
-.home-hub { margin-top: 20px; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
-.hub-item { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; border-radius: 14px;
-  background: var(--vp-c-bg-alt); border: 1px solid var(--vp-c-divider); color: inherit; }
-.hub-item strong { font-size: 1.02rem; color: var(--bomnal-heading); }
-.hub-item p { margin: 0; font-size: 0.9rem; color: var(--vp-c-text-2); line-height: 1.5; }
-.hub-item.hub-all { background: var(--vp-c-bg-elv); }
+/* 홈 - 두 갈래 아래 대표 책 1권 띠 → /books */
+.home-book { margin-top: 20px; display: flex; align-items: center; gap: 20px; padding: 18px 24px; }
+.home-book img { width: 72px; height: auto; border-radius: 6px; flex-shrink: 0; }
+.home-book .hb-text { flex: 1; min-width: 0; }
+.home-book strong { display: block; margin-top: 4px; font-size: 1.1rem; color: var(--bomnal-heading); }
+.home-book p { margin: 2px 0 0; font-size: 0.92rem; color: var(--vp-c-text-2); }
+.home-book .buy-links { margin: 0; flex-shrink: 0; }
+@media (max-width: 640px) { .home-book { flex-wrap: wrap; } .home-book .buy-links { width: 100%; } }
 
 /* 손(/work) 고정가 패키지 카드 */
 .pricing-grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); margin: 20px 0 24px; }
@@ -215,9 +228,10 @@
 .price-desc { margin: 0 0 14px; font-size: 0.95rem; color: var(--vp-c-text-2); line-height: 1.6; }
 .vp-doc .price-card ul { margin: 0 0 18px; padding-left: 1.1em; font-size: 0.93rem; color: var(--vp-c-text-1); }
 .vp-doc .price-card li + li { margin-top: 4px; }
-.price-cta { margin-top: auto; align-self: flex-start;
-  background: var(--vp-button-alt-bg); color: var(--vp-button-alt-text); }
-.price-cta:hover { background: var(--vp-button-alt-hover-bg); color: var(--vp-button-alt-hover-text); text-decoration: none; }
+.price-cta { margin-top: auto; align-self: flex-start; }
+/* 보조 버튼 색: 상담 버튼(.price-cta)과 맛보기 PDF 같은 .buy-links 안의 a.alt 가 같이 쓴다 */
+.price-cta, .vp-doc .buy-links a.alt { background: var(--vp-button-alt-bg); color: var(--vp-button-alt-text); }
+.price-cta:hover, .vp-doc .buy-links a.alt:hover { background: var(--vp-button-alt-hover-bg); color: var(--vp-button-alt-hover-text); text-decoration: none; }
 .price-cta.primary { background: var(--vp-button-brand-bg); color: var(--vp-button-brand-text); }
 .price-cta.primary:hover { background: var(--vp-button-brand-hover-bg); color: var(--vp-button-brand-hover-text); text-decoration: none; }
 .contact-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }

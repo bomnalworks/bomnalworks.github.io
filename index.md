@@ -48,31 +48,15 @@ hero:
   </div>
 </div>
 
-<div class="home-hub">
-  <div class="hub-item">
-    <span class="svc-tag">도구 · 무료</span>
-    <strong>무료 SEO · 검색등록 진단</strong>
-    <p>주소만 넣으면 12가지 SEO 점검과 JSON-LD 생성</p>
-    <a class="card-go" href="https://seo.bomnalworks.com/">진단 열기 →</a>
+<!-- 대표 책 1권 띠. 가격은 넣지 않는다(정가 전환 때 고칠 곳을 /books 한 곳으로). _pipeline/06-홈페이지-전자책-판매-보완.md 2단계 -->
+<div class="home-book">
+  <img src="/images/books/homepage-rent-escape-280.jpg" alt="전자책 홈페이지 월세 탈출 표지" width="72" height="102" loading="lazy" decoding="async">
+  <div class="hb-text">
+    <span class="svc-tag">대표 책</span>
+    <strong>홈페이지 월세 탈출</strong>
+    <p>홈페이지 빌더 1년 19만 원을 0원으로. 내지 4장과 맛보기 PDF 14쪽을 먼저 보실 수 있습니다.</p>
   </div>
-  <div class="hub-item">
-    <span class="svc-tag">앱 · 무료</span>
-    <strong>봄날 메모 · ClaudePet</strong>
-    <p>회원가입 없이 PC에서 바로 쓰는 작은 도구</p>
-    <a class="card-go" href="/app">앱 보기 →</a>
-  </div>
-  <div class="hub-item">
-    <span class="svc-tag">놀이 · 무료</span>
-    <strong>봄날 운세 오락실</strong>
-    <p>2027 토정비결과 추억의 게임 · 서버 전송 없음</p>
-    <a class="card-go" href="https://play.bomnalworks.com/">놀러 가기 →</a>
-  </div>
-  <div class="hub-item hub-all">
-    <span class="svc-tag">모아보기</span>
-    <strong>전체 한눈에 보기</strong>
-    <p>책·외주·도구·앱·놀이까지 한곳에</p>
-    <a class="card-go" href="/services">전체 보기 →</a>
-  </div>
+  <p class="buy-links"><a href="/books">미리보기 · 구매</a></p>
 </div>
 
 </section>
@@ -84,6 +68,11 @@ hero:
 <p class="lead">0원에서 시작한 기록입니다. 안 된 시도도 안 됐다고 적습니다.</p>
 
 <PostList :limit="3" />
+
+<!-- 무료 도구 4칸 허브는 첫 화면 타깃을 흐려 한 줄 띠로 줄여 여기로 옮겼다(2026-12-11). 전체 목록은 /services -->
+<div class="home-play">
+  <p>무료로 써 보기: <a href="https://seo.bomnalworks.com/">SEO 진단</a> · <a href="/app">봄날 메모</a> · <a href="https://play.bomnalworks.com/">운세 오락실</a> · <a href="/services">전체 보기</a></p>
+</div>
 
 </section>
 
