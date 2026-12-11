@@ -40,7 +40,7 @@ export default defineConfig({
   description: '작게 만들고, 숫자 그대로 적습니다. 작은 사업체의 업무 시스템과 0원 홈페이지를 만들고, 그 과정을 전자책과 블로그에 남깁니다.',
   cleanUrls: true,
   lastUpdated: false,
-  srcExclude: ['README.md', ...scheduled],
+  srcExclude: ['README.md', 'AGENTS.md', ...scheduled],
   sitemap: { hostname: 'https://bomnalworks.com' },
   transformHead({ pageData }) {
     const rel = pageData.relativePath
