@@ -1,7 +1,7 @@
 ---
 title: 손 - 맡기실 분께
 outline: false
-description: 호스팅 유지비 0원 홈페이지. 0원 세팅 제작비 15만 원(도메인 별도), 신규 소개 사이트 30만 원, 기업 이전·리뉴얼 50만 원(모두 VAT 별도, 신규·기업은 첫 해 도메인 신청비 포함·보유 시 2만 원 차감). 얼리버드 선착순 55명 할인. 상시 서버·DB 업무 시스템은 별도 협의. 작업 사례와 제안서·PPT 예제, 자주 묻는 질문.
+description: 호스팅 유지비 0원 홈페이지. 0원 세팅 제작비 15만 원(도메인 별도), 신규 소개 사이트 30만 원, 기업 이전·리뉴얼 50만 원(모두 VAT 별도, 신규·기업은 첫 해 도메인 신청비 포함·보유 시 2만 원 차감). 얼리버드 선착순 55명 할인. 상시 서버·DB 업무 시스템은 별도 협의. 작업 사례와 용도별 PPT 템플릿 5종, 자주 묻는 질문.
 ---
 
 # 손 · 맡기실 분께
@@ -132,19 +132,21 @@ description: 호스팅 유지비 0원 홈페이지. 0원 세팅 제작비 15만 
 
 [사이트 보기 →](https://ecofreenet.com)
 
-### 제안서·발표 자료(PPT) · 봄날웍스 소개 예제
+### 제안서·발표 자료(PPT) · 용도별 템플릿 5종
 
-제안서와 발표 자료도 만듭니다. 아래는 봄날웍스를 소개하는 5장짜리 예제로, 고객 작업이 아니라 이렇게 만든다는 견본입니다. 막대·꺾은선·원·도넛·누적 막대·방사형·영역·분산형·혼합형 등 그래프 10종을 PowerPoint에서 바로 고칠 수 있는 형태로 넣었습니다. **'예시'라고 적힌 그래프는 가상 수치**입니다.
+제안서와 발표 자료도 만듭니다. 아래는 봄날웍스 이야기를 **제안서·홍보·제품 소개·회사 소개·운영 리포트** 다섯 가지 용도로 나눠, 용도마다 구성과 디자인을 달리 만든 5장짜리 견본입니다. 고객 작업이 아니라 이렇게 만든다는 예시이며, 막대·꺾은선·원·도넛·누적 막대·간트형 일정표·방사형·영역·분산형·혼합형 등 그래프 12종을 PowerPoint에서 바로 고칠 수 있는 형태로 넣었습니다. ○○베이커리·○○공방은 가상의 예시 고객이고, **'예시'라고 적힌 그래프는 가상 수치**입니다.
+
+[![PPT 템플릿 5종을 한 장에 모은 미리보기](/images/work/ppt-templates/overview.jpg)](/images/work/ppt-templates/overview.jpg)
 
 <div class="ppt-grid">
-  <a href="/images/work/ppt/ppt-slide-1.jpg" target="_blank"><img src="/images/work/ppt/ppt-slide-1.jpg" alt="PPT 예제 1장: 표지와 도넛 그래프" loading="lazy"></a>
-  <a href="/images/work/ppt/ppt-slide-2.jpg" target="_blank"><img src="/images/work/ppt/ppt-slide-2.jpg" alt="PPT 예제 2장: 5년 누적 비용 꺾은선 그래프와 가로 막대" loading="lazy"></a>
-  <a href="/images/work/ppt/ppt-slide-3.jpg" target="_blank"><img src="/images/work/ppt/ppt-slide-3.jpg" alt="PPT 예제 3장: 상품 가격 막대, 누적 막대, 원 그래프" loading="lazy"></a>
-  <a href="/images/work/ppt/ppt-slide-4.jpg" target="_blank"><img src="/images/work/ppt/ppt-slide-4.jpg" alt="PPT 예제 4장: 에코프리넷 사례 숫자, 방사형과 영역 그래프" loading="lazy"></a>
-  <a href="/images/work/ppt/ppt-slide-5.jpg" target="_blank"><img src="/images/work/ppt/ppt-slide-5.jpg" alt="PPT 예제 5장: 진행 순서, 혼합형과 분산형 그래프" loading="lazy"></a>
+  <a href="/files/bomnalworks-ppt-1-proposal.pdf" target="_blank"><img src="/images/work/ppt-templates/cover-1-proposal.jpg" alt="제안서용 템플릿 표지: 흰 바탕과 네이비, ○○베이커리 홈페이지 구축 제안서" loading="lazy"><span>제안서용</span></a>
+  <a href="/files/bomnalworks-ppt-2-promo.pdf" target="_blank"><img src="/images/work/ppt-templates/cover-2-promo.jpg" alt="홍보용 템플릿 표지: 코랄 바탕에 홈페이지 제작비 0원, 선착순 55명" loading="lazy"><span>홍보용</span></a>
+  <a href="/files/bomnalworks-ppt-3-product.pdf" target="_blank"><img src="/images/work/ppt-templates/cover-3-product.jpg" alt="제품 소개용 템플릿 표지: 하늘색 바탕과 상품 3종" loading="lazy"><span>제품 소개용</span></a>
+  <a href="/files/bomnalworks-ppt-4-company.pdf" target="_blank"><img src="/images/work/ppt-templates/cover-4-company.jpg" alt="회사 소개용 템플릿 표지: 크림 바탕과 종이비행기 로고" loading="lazy"><span>회사 소개용</span></a>
+  <a href="/files/bomnalworks-ppt-5-report.pdf" target="_blank"><img src="/images/work/ppt-templates/cover-5-report.jpg" alt="운영 리포트용 템플릿 표지: 어두운 대시보드와 숫자 타일" loading="lazy"><span>운영 리포트용</span></a>
 </div>
 
-[예제 PDF로 보기 →](/files/bomnalworks-promo-sample.pdf)
+표지를 누르면 그 템플릿의 PDF가 열립니다. [5종 합본 PDF로 보기 →](/files/bomnalworks-ppt-templates-5.pdf)
 
 ### 실습 예시 · 봄날비누공방
 

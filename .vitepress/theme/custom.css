@@ -309,3 +309,4 @@
 .ppt-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); margin: 16px 0 12px; }
 .ppt-grid a { display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--vp-c-divider); }
 .ppt-grid img { display: block; width: 100%; height: auto; }
+.ppt-grid span { display: block; padding: 6px 10px; font-size: 13px; font-weight: 600; color: var(--vp-c-text-1); }
