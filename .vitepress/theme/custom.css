@@ -73,6 +73,8 @@
 .VPNav { display: none !important; }
 .VPContent { padding-top: 0 !important; }
 .VPHome { padding-top: 24px !important; }
+/* 첫 화면(3안, BomnalHome.vue)은 VitePress 홈 여백 없이 꽉 채운다 */
+.bw-home-page .VPHome { padding-top: 0 !important; margin-bottom: 0 !important; }
 .VPHero .container { max-width: 1200px !important; }
 .VPFooter .container { max-width: 1200px !important; }
 
