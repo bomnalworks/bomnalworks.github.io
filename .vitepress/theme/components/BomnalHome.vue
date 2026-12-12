@@ -32,13 +32,45 @@ onMounted(refreshSale)
           <circle cx="450" cy="450" r="230" stroke="#F6ECD4" stroke-opacity=".38" stroke-width="1.5" />
           <circle cx="450" cy="450" r="320" stroke="#F6ECD4" stroke-opacity=".38" stroke-width="1.5" />
           <circle cx="450" cy="450" r="410" stroke="#F6ECD4" stroke-opacity=".38" stroke-width="1.5" stroke-dasharray="3 9" />
-          <g class="orbit-spin">
-            <circle cx="450" cy="220" r="13" fill="#DE5B33" />
-            <circle cx="450" cy="220" r="22" stroke="#DE5B33" stroke-width="1.5" />
+          <g class="orb" style="animation-duration:48s;animation-delay:-0.0s">
+              <circle cx="450" cy="310" r="5" fill="#F6ECD4" />
           </g>
-          <g class="orbit-spin-rev">
-            <circle cx="130" cy="450" r="10" fill="#E79A28" />
-            <circle cx="770" cy="450" r="7" fill="#F6ECD4" />
+          <g class="orb" style="animation-duration:48s;animation-delay:-20.0s">
+              <circle cx="450" cy="310" r="4" fill="#E79A28" />
+          </g>
+          <g class="orb" style="animation-duration:48s;animation-delay:-33.3s">
+              <circle cx="450" cy="310" r="3.5" fill="#DE5B33" />
+          </g>
+          <g class="orb" style="animation-duration:110s;animation-delay:-0.0s">
+              <circle cx="450" cy="220" r="13" fill="#DE5B33" />
+              <circle cx="450" cy="220" r="22" stroke="#DE5B33" stroke-width="1.5" />
+          </g>
+          <g class="orb" style="animation-duration:110s;animation-delay:-39.7s">
+              <circle cx="450" cy="220" r="6" fill="#F6ECD4" />
+          </g>
+          <g class="orb" style="animation-duration:110s;animation-delay:-71.8s">
+              <circle cx="450" cy="220" r="5" fill="#E79A28" />
+          </g>
+          <g class="orb orb-rev" style="animation-duration:170s;animation-delay:-0.0s">
+              <circle cx="450" cy="130" r="10" fill="#E79A28" />
+          </g>
+          <g class="orb orb-rev" style="animation-duration:170s;animation-delay:-44.9s">
+              <circle cx="450" cy="130" r="7" fill="#F6ECD4" />
+          </g>
+          <g class="orb orb-rev" style="animation-duration:170s;animation-delay:-94.4s">
+              <circle cx="450" cy="130" r="6" fill="#DE5B33" />
+          </g>
+          <g class="orb orb-rev" style="animation-duration:170s;animation-delay:-136.9s">
+              <circle cx="450" cy="130" r="4" fill="#F6ECD4" />
+          </g>
+          <g class="orb" style="animation-duration:260s;animation-delay:-28.9s">
+              <circle cx="450" cy="40" r="4" fill="#F6ECD4" />
+          </g>
+          <g class="orb" style="animation-duration:260s;animation-delay:-115.6s">
+              <circle cx="450" cy="40" r="5" fill="#E79A28" />
+          </g>
+          <g class="orb" style="animation-duration:260s;animation-delay:-202.2s">
+              <circle cx="450" cy="40" r="3" fill="#F6ECD4" />
           </g>
           <circle cx="450" cy="450" r="5" fill="#F6ECD4" />
         </svg>
@@ -338,11 +370,11 @@ onMounted(refreshSale)
 .bw-home .hero { position: relative; padding: clamp(56px, 9vw, 110px) 0 clamp(64px, 8vw, 96px); overflow: hidden; background: var(--forest); color: var(--cream-on-dark); }
 .bw-home .orbits { position: absolute; top: -340px; right: -300px; width: 900px; height: 900px; pointer-events: none; z-index: 0; }
 .bw-home .orbits svg { width: 100%; height: 100%; overflow: visible; }
-.bw-home .orbit-spin { transform-origin: 450px 450px; animation: bw-spin 140s linear infinite; }
-.bw-home .orbit-spin-rev { transform-origin: 450px 450px; animation: bw-spin-rev 200s linear infinite; }
+.bw-home .orb { transform-origin: 450px 450px; animation-name: bw-spin; animation-timing-function: linear; animation-iteration-count: infinite; }
+.bw-home .orb-rev { animation-name: bw-spin-rev; }
 @keyframes bw-spin { to { transform: rotate(360deg); } }
 @keyframes bw-spin-rev { to { transform: rotate(-360deg); } }
-@media (prefers-reduced-motion: reduce) { .bw-home .orbit-spin, .bw-home .orbit-spin-rev { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .bw-home .orb { animation: none; } }
 @media (max-width: 760px) { .bw-home .orbits { top: -420px; right: -430px; width: 760px; height: 760px; } }
 .bw-home .hero-in { position: relative; z-index: 1; }
 .bw-home .hero .issue { font-family: var(--mono); font-size: 13px; letter-spacing: .08em; color: var(--amber-soft); display: flex; align-items: center; gap: 10px; margin-bottom: 26px; }
