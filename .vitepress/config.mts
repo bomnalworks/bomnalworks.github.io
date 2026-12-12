@@ -23,6 +23,9 @@ const SEO_URL = 'https://seo.bomnalworks.com/'     // 무료 도구 (SEO·검색
 // 방문 통계(Google 애널리틱스 4). play.bomnalworks.com 과 같은 측정 ID - 보고서에서 '호스트 이름'으로 두 사이트를 나눠 본다.
 // 쪽을 옮길 때(SPA)의 페이지 조회는 GA4 웹 스트림의 '향상된 측정 - 브라우저 기록 이벤트 기반 페이지 변경'이 센다.
 // 무엇을 모으는지는 /privacy 에 적었다. 바꾸면 그 페이지도 같이 고친다.
+// 공유 미리보기 이미지. 그림을 바꾸면 v 값을 올려야 카카오톡·페이스북 등이 예전 그림을 버리고 새로 가져간다.
+const OG_IMAGE = 'https://bomnalworks.com/og.png?v=20261212'
+
 const GA_ID = 'G-VFY32V5YRJ'
 
 // 애드센스 승인을 받으면 아래 두 값을 채운다. 비어 있으면 광고 자리는 화면에 아무것도 그리지 않는다.
@@ -66,7 +69,7 @@ export default defineConfig({
               name: '봄날웍스 (봄날의곰)',
               url: 'https://bomnalworks.com/',
               email: 'contact@bomnalworks.com',
-              logo: 'https://bomnalworks.com/og.png',
+              logo: 'https://bomnalworks.com/icon-512.png',
               sameAs: [
                 'https://www.threads.com/@bomnalworks',
                 'https://www.instagram.com/bomnalworks/',
@@ -88,7 +91,7 @@ export default defineConfig({
             headline: pageData.title || '봄날웍스 기록',
             description: pageDesc,
             url: canonical,
-            image: 'https://bomnalworks.com/og.png',
+            image: OG_IMAGE,
             author: { '@type': 'Organization', name: '봄날웍스', url: 'https://bomnalworks.com/' },
             ...(pageData.frontmatter?.date ? { datePublished: String(pageData.frontmatter.date).slice(0, 10) } : {})
           }
@@ -114,8 +117,11 @@ export default defineConfig({
     // 브랜드 색·로고: bomnal/brand/BRAND.md (로고 원본 brand/logo/, 공유 이미지 brand/src/og.html)
     ['meta', { name: 'theme-color', content: '#f7f4ed', media: '(prefers-color-scheme: light)' }],
     ['meta', { name: 'theme-color', content: '#1e1a16', media: '(prefers-color-scheme: dark)' }],
+    // 2026-12-12 종이비행기 로고로 교체 (헤더 /logo/plane.svg, 파비콘 favicon.svg·favicon.ico·apple-touch-icon.png, 공유 이미지 og.png)
+    ['link', { rel: 'icon', href: '/favicon.ico', sizes: '48x48' }],
     ['link', { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' }],
-    ['meta', { property: 'og:image', content: 'https://bomnalworks.com/og.png' }],
+    ['link', { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' }],
+    ['meta', { property: 'og:image', content: OG_IMAGE }],
     ['meta', { property: 'og:image:width', content: '1200' }],
     ['meta', { property: 'og:image:height', content: '630' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
@@ -129,7 +135,7 @@ export default defineConfig({
   ],
   themeConfig: {
     siteTitle: '봄날웍스',
-    logo: { light: '/logo/symbol.svg', dark: '/logo/symbol-ivory.svg', alt: '' },
+    logo: { src: '/logo/plane.svg', alt: '' },
     // 손 · 책 · 앱 · 도구 · 놀이 + 블로그(기록) (BRAND.md 1·6장)
     nav: [
       { text: '손', link: '/work', activeMatch: '^/work' },

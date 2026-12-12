@@ -30,8 +30,7 @@ function toggleTheme() {
     <div class="bm-header-inner">
       <div class="bm-brand-wrap">
         <a class="bm-brand" href="/" title="봄날웍스 메인으로 이동">
-          <img class="only-light" src="/logo/symbol.svg" alt="" width="30" height="30" />
-          <img class="only-dark" src="/logo/symbol-ivory.svg" alt="" width="30" height="30" />
+          <img src="/logo/plane.svg" alt="" width="30" height="30" />
           <span>봄날웍스</span>
         </a>
         <a v-if="sub" class="bm-brand-sub" :href="sub.href">{{ sub.label }}</a>
