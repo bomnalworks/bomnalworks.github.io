@@ -20,7 +20,7 @@ description: 봄날웍스의 0원 홈페이지 제작·전자책·무료 PC 프�
   <div class="quick-card">
     <span class="svc-tag">손 · 맡기기</span>
     <strong>홈페이지 세팅·리뉴얼·업무 시스템을 맡기고 싶다면</strong>
-    <p>0원 세팅 15만 원 · 신규 30만 원 · 기업 50만 원(VAT 별도·도메인 포함), 상시 서버·DB는 별도 협의합니다.</p>
+    <p>0원 세팅 15만 원(도메인 별도) · 신규 30만 원 · 기업 50만 원(VAT 별도·신규·기업은 도메인 포함), 상시 서버·DB는 별도 협의합니다.</p>
     <a class="card-go" href="/work">가격·범위 보기 →</a>
   </div>
   <div class="quick-card">
@@ -49,7 +49,7 @@ description: 봄날웍스의 0원 홈페이지 제작·전자책·무료 PC 프�
   <div class="svc-card">
     <div class="svc-head"><span class="svc-tag">손</span><span class="svc-status">운영 중</span></div>
     <h3>0원 홈페이지 세팅 · 제작</h3>
-    <p>정적 홈페이지 호스팅 유지비 0원. 세팅 15만 원 · 신규 30만 원 · 기업 이전 50만 원(VAT 별도, 첫 해 도메인 신청비 포함·보유 시 2만 원 차감), 상시 서버·DB는 별도 협의.</p>
+    <p>정적 홈페이지 호스팅 유지비 0원. 세팅 15만 원(도메인 별도) · 신규 30만 원 · 기업 이전 50만 원(VAT 별도, 신규·기업은 첫 해 도메인 신청비 포함·보유 시 2만 원 차감), 상시 서버·DB는 별도 협의.</p>
     <a class="card-go" href="/work#pricing">가격과 범위 보기 →</a>
   </div>
   <div class="svc-card">

@@ -40,7 +40,7 @@ hero:
     <h3>호스팅 유지비 0원 홈페이지와 업무 시스템</h3>
     <p>소개 홈페이지는 호스팅 유지비 0원으로, 수발주·정산 같은 업무는 안정적인 웹 시스템으로 만듭니다.</p>
     <ul>
-      <li>0원 세팅 <span class="big-num">15만 원</span> · 신규 <span class="big-num">30만 원</span> · 기업 리뉴얼 <span class="big-num">50만 원</span> (VAT 별도 · 도메인 신청비 포함, 보유 시 2만 원 차감)</li>
+      <li>0원 세팅 <span class="big-num">15만 원</span> · 신규 <span class="big-num">30만 원</span> · 기업 리뉴얼 <span class="big-num">50만 원</span> (VAT 별도 · 0원 세팅은 도메인 별도, 신규·기업은 도메인 신청비 포함·보유 시 2만 원 차감)</li>
       <li>상시 서버·DB 업무 시스템은 별도 협의 (클라우드·서버 고객 실비)</li>
       <li>검수용 주소에서 직접 확인하고, 오픈 뒤 한 달 하자보수</li>
     </ul>
