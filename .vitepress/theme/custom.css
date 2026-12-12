@@ -304,3 +304,8 @@
 .vp-doc a.card-go, a.card-go { margin-top: auto; padding-top: 8px; align-self: flex-start; font-size: 0.92rem; font-weight: 700;
   color: var(--vp-c-brand-1); text-decoration: none; }
 .vp-doc a.card-go:hover, a.card-go:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* 맡기실 분께(/work) PPT 예제 미리보기 */
+.ppt-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); margin: 16px 0 12px; }
+.ppt-grid a { display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--vp-c-divider); }
+.ppt-grid img { display: block; width: 100%; height: auto; }
