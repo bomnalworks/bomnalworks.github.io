@@ -2,7 +2,7 @@
 // 첫 화면 (2026-12-12 "봄날웍스 홈페이지 3안" 시안으로 리뉴얼)
 // 숫자·가격은 /work · /books 와 같아야 한다. 고칠 때 grep -rn "10,000\|12,900\|특가\|얼리버드" 로 같이 찾는다.
 // 전자책 특가는 12/31 까지. 1/1 부터는 SALE_END 가 지나 정가 12,900원만 자동으로 보인다(매일 07:00 예약 빌드 + 방문자 브라우저).
-import { ref, onMounted } from 'vue'
+import { ref, onMounted, onBeforeUnmount } from 'vue'
 import PostList from './PostList.vue'
 
 const SALE_END = new Date('2026-12-31T23:59:59+09:00').getTime()
@@ -19,7 +19,41 @@ function refreshSale() {
   dday.value = days > 1 ? `D-${days - 1}` : days === 1 ? 'D-Day' : ''
 }
 refreshSale()
-onMounted(refreshSale)
+
+// No.04 만든 것들: 카드가 처음 화면에 들어올 때 한 번만 살짝 떠오른다 (emilkowalski/skills animate·choreograph 원칙).
+// - 처음 열었을 때 이미 보이는 카드는 건드리지 않는다(보이던 게 사라졌다 나타나지 않게).
+// - 같은 순간에 들어온 카드끼리만 시차를 주고, 간격은 점점 줄인다(0·90·160·210ms).
+// - 움직임 줄이기 설정이면 CSS 가 위치 이동 없이 흐려졌다 보이기만 한다.
+const worksEl = ref<HTMLElement | null>(null)
+const REVEAL_DELAYS = [0, 90, 160, 210]
+let revealIO: IntersectionObserver | null = null
+
+function setupReveal() {
+  const root = worksEl.value
+  if (!root || typeof IntersectionObserver === 'undefined') return
+  const below = Array.from(root.querySelectorAll<HTMLElement>('.work-card'))
+    .filter((el) => el.getBoundingClientRect().top > window.innerHeight * 0.9)
+  if (!below.length) return
+  below.forEach((el) => el.classList.add('is-waiting'))
+  revealIO = new IntersectionObserver((entries) => {
+    let i = 0
+    for (const e of entries) {
+      if (!e.isIntersecting) continue
+      const el = e.target as HTMLElement
+      el.style.animationDelay = `${REVEAL_DELAYS[Math.min(i++, REVEAL_DELAYS.length - 1)]}ms`
+      el.classList.remove('is-waiting')
+      el.classList.add('is-in')
+      revealIO?.unobserve(el)
+    }
+  }, { rootMargin: '0px 0px -10% 0px' })
+  below.forEach((el) => revealIO!.observe(el))
+}
+
+onMounted(() => {
+  refreshSale()
+  setupReveal()
+})
+onBeforeUnmount(() => revealIO?.disconnect())
 </script>
 
 <template>
@@ -250,11 +284,75 @@ onMounted(refreshSale)
       </div>
     </section>
 
-    <!-- No.04 외주 가격 (/work 와 같은 숫자) -->
-    <section class="pricing" id="pricing">
+    <!-- No.04 만든 것들: 실제 사례 + 견본. 비누공방 사이트 자체는 전자책 실습용이라 손대지 않고 그림·링크로만 소개한다. -->
+    <section class="works" id="works" ref="worksEl">
       <div class="wrap">
         <div class="sec-head">
           <span class="no">No. 04</span>
+          <h2>만든 것들</h2>
+          <p>실제로 맡아 만든 홈페이지와, 책·도안·PPT로 만든 견본입니다. 눌러서 직접 보세요.</p>
+        </div>
+        <div class="work-grid">
+          <a class="work-card" href="/work#portfolio">
+            <div class="frame frame-eco">
+              <img src="/images/home/ecofreenet.jpg" alt="(주)에코프리넷 홈페이지 첫 화면" width="800" height="555" loading="lazy" decoding="async" />
+            </div>
+            <div class="wbody">
+              <p class="wkind"><span class="wtag wtag-real">실제 사례</span>홈페이지 이전·리뉴얼</p>
+              <h3>(주)에코프리넷</h3>
+              <p class="wdesc">10년 쓰던 워드프레스 홈페이지를 새로 만들어 옮기고, 매달 나가던 호스팅비를 0원으로 줄였습니다.</p>
+              <span class="wgo">작업 내용 보기 <span class="arr" aria-hidden="true">→</span></span>
+            </div>
+          </a>
+
+          <a class="work-card" href="https://bomnal-lab.github.io/" target="_blank" rel="noopener">
+            <div class="frame frame-soap">
+              <img src="/images/home/soap-hero.jpg" alt="봄날비누공방 견본 홈페이지 첫 화면" width="672" height="649" loading="lazy" decoding="async" />
+              <img class="img-alt" src="/images/home/soap-gallery.jpg" alt="" aria-hidden="true" width="672" height="649" loading="lazy" decoding="async" />
+            </div>
+            <div class="wbody">
+              <p class="wkind"><span class="wtag wtag-ex">실습 예시</span>전자책 따라 만들기</p>
+              <h3>봄날비누공방</h3>
+              <p class="wdesc">전자책 「홈페이지 월세 탈출」 실습대로 만든 견본 홈페이지입니다. 책을 따라 하면 이런 사이트가 나옵니다.</p>
+              <span class="wgo">견본 사이트 열기 <span class="arr" aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+
+          <a class="work-card" href="/books">
+            <div class="frame frame-color">
+              <img src="/images/home/coloring-1.jpg" alt="어르신 색칠공부 도안 미리보기: 사과, 찻주전자, 해바라기, 고양이 등 10장" width="800" height="416" loading="lazy" decoding="async" />
+              <img class="img-alt" src="/images/home/coloring-2.jpg" alt="" aria-hidden="true" width="800" height="416" loading="lazy" decoding="async" />
+            </div>
+            <div class="wbody">
+              <p class="wkind"><span class="wtag wtag-own">직접 출간</span>그림 도안 · 종이책</p>
+              <h3>어르신 색칠공부 그림책</h3>
+              <p class="wdesc">큰 그림, 굵은 선의 A4 도안 30장입니다. 미국 아마존에서는 종이책 1·2권으로도 팝니다.</p>
+              <span class="wgo">도안 보러 가기 <span class="arr" aria-hidden="true">→</span></span>
+            </div>
+          </a>
+
+          <a class="work-card" href="/work#ppt">
+            <div class="frame frame-ppt" aria-hidden="true">
+              <img class="deck deck-l" src="/images/home/ppt-2-promo.jpg" alt="" width="560" height="315" loading="lazy" decoding="async" />
+              <img class="deck deck-r" src="/images/home/ppt-4-company.jpg" alt="" width="560" height="315" loading="lazy" decoding="async" />
+              <img class="deck deck-c" src="/images/home/ppt-1-proposal.jpg" alt="" width="560" height="315" loading="lazy" decoding="async" />
+            </div>
+            <div class="wbody">
+              <p class="wkind"><span class="wtag wtag-own">견본</span>제안서·발표 자료</p>
+              <h3>용도별 PPT 템플릿 5종</h3>
+              <p class="wdesc">제안서, 홍보, 제품 소개, 회사 소개, 운영 리포트. 용도마다 구성과 디자인을 달리 만들었습니다.</p>
+              <span class="wgo">5종 모두 보기 <span class="arr" aria-hidden="true">→</span></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- No.05 외주 가격 (/work 와 같은 숫자) -->
+    <section class="pricing" id="pricing">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="no">No. 05</span>
           <h2>외주 가격</h2>
           <p>가격을 먼저 공개합니다. 범위를 글로 정하고, 정한 만큼만 만듭니다.</p>
         </div>
@@ -295,11 +393,11 @@ onMounted(refreshSale)
       </div>
     </section>
 
-    <!-- No.05 최근 기록 -->
+    <!-- No.06 최근 기록 -->
     <section class="notes" id="notes">
       <div class="wrap">
         <div class="sec-head">
-          <span class="no">No. 05</span>
+          <span class="no">No. 06</span>
           <h2>최근 기록</h2>
           <p>0원에서 시작한 기록입니다. 안 된 시도도 안 됐다고 적습니다. <a href="/blog/">전체 보기 →</a></p>
         </div>
@@ -492,7 +590,73 @@ onMounted(refreshSale)
   .bw-home .index-row .one { grid-column: 2; }
 }
 
-/* No.04 pricing */
+/* No.04 works — 움직임은 emilkowalski/skills 원칙대로: transform·opacity 만, 강한 ease-out, UI 반응은 300ms 안,
+   마우스가 있는 화면에서만 hover 움직임, 움직임 줄이기 설정이면 이동 없이 흐려지기만 한다. */
+.bw-home { --bw-ease-out: cubic-bezier(0.23, 1, 0.32, 1); --bw-ease-in-out: cubic-bezier(0.77, 0, 0.175, 1); }
+.bw-home .works { padding: clamp(40px, 6vw, 72px) 0 clamp(20px, 3vw, 32px); }
+.bw-home .work-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+@media (max-width: 760px) { .bw-home .work-grid { grid-template-columns: 1fr; gap: 16px; } }
+.bw-home .work-card { position: relative; display: flex; flex-direction: column; text-decoration: none; color: inherit; background: var(--paper); border: 1px solid var(--line);
+  border-radius: 22px; overflow: hidden; -webkit-tap-highlight-color: transparent; transition: transform 200ms var(--bw-ease-out), border-color 200ms ease; }
+.bw-home .work-card::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; box-shadow: 0 18px 40px -22px rgba(44, 32, 21, .45); opacity: 0; transition: opacity 200ms ease; }
+.bw-home .work-card:active { transform: scale(.985); transition-duration: 120ms; }
+.bw-home .work-card:focus-visible { outline: 2px solid var(--coral); outline-offset: 3px; }
+.bw-home .work-card .frame { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: var(--cream-deep); border-bottom: 1px solid var(--line); }
+.bw-home .frame > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; max-width: none; }
+.bw-home .frame-eco img { object-position: top; transition: transform 300ms var(--bw-ease-out); }
+.bw-home .frame-soap img { object-position: 50% 72%; }
+.bw-home .frame-soap .img-alt { object-position: 50% 30%; opacity: 0; transition: opacity 300ms ease; }
+.bw-home .frame-color { background: #fff; }
+.bw-home .frame-color img { object-fit: contain; padding: 4% 3%; }
+.bw-home .frame-color .img-alt { background: #fff; clip-path: inset(0 100% 0 0); transition: clip-path 450ms var(--bw-ease-in-out); }
+.bw-home .frame-ppt { background: var(--icon-amber-bg); }
+.bw-home .frame-ppt .deck { inset: auto; left: 50%; top: 50%; width: 62%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px;
+  box-shadow: 0 10px 24px -12px rgba(44, 32, 21, .5); transition: transform 260ms var(--bw-ease-out); }
+.bw-home .frame-ppt .deck-l { transform: translate(-50%, -50%) translateX(-22%) rotate(-7deg); }
+.bw-home .frame-ppt .deck-r { transform: translate(-50%, -50%) translateX(22%) rotate(6deg); }
+.bw-home .frame-ppt .deck-c { transform: translate(-50%, -50%) translateY(6%); }
+.bw-home .wbody { padding: 22px 24px 24px; display: flex; flex-direction: column; flex: 1; }
+.bw-home .wkind { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 13.5px; color: var(--ink-soft); margin-bottom: 8px; }
+.bw-home .wtag { font-size: 12.5px; font-weight: 800; border-radius: 999px; padding: 3px 10px; }
+.bw-home .wtag-real { background: var(--icon-green-bg); color: var(--green-deep); }
+.bw-home .wtag-ex { background: var(--icon-coral-bg); color: var(--coral-deep); }
+.bw-home .wtag-own { background: var(--icon-amber-bg); color: var(--icon-amber-fg); }
+.dark .bw-home .wtag-real { color: var(--muted-on-dark); }
+.dark .bw-home .wtag-ex { color: var(--coral-soft); }
+.bw-home .work-card h3 { font-family: var(--serif); font-weight: 700; font-size: 22px; line-height: 1.3; margin-bottom: 8px; }
+.bw-home .wdesc { color: var(--ink-soft); font-size: 15px; margin-bottom: 16px; }
+.bw-home .wgo { margin-top: auto; font-weight: 700; font-size: 15px; display: inline-flex; align-items: center; gap: 6px; }
+.bw-home .wgo .arr { display: inline-block; transition: transform 200ms var(--bw-ease-out); }
+@media (hover: hover) and (pointer: fine) {
+  .bw-home .work-card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--line), var(--ink) 25%); }
+  .bw-home .work-card:hover::after { opacity: 1; }
+  .bw-home .work-card:active { transform: translateY(-3px) scale(.985); }
+  .bw-home .work-card:hover .wgo .arr { transform: translateX(3px); }
+  .bw-home .work-card:hover .frame-eco img { transform: scale(1.03); }
+  .bw-home .work-card:hover .frame-soap .img-alt { opacity: 1; }
+  .bw-home .work-card:hover .frame-color .img-alt { clip-path: inset(0 0 0 0); }
+  .bw-home .work-card:hover .deck-l { transform: translate(-50%, -50%) translateX(-30%) rotate(-10deg); }
+  .bw-home .work-card:hover .deck-r { transform: translate(-50%, -50%) translateX(30%) rotate(9deg); }
+  .bw-home .work-card:hover .deck-c { transform: translate(-50%, -50%) translateY(2%); }
+}
+/* 처음 화면에 들어올 때 한 번: 아래에서 14px 떠오르며 보인다. 'backwards' 라서 끝나면 hover 움직임을 막지 않는다. */
+.bw-home .work-card.is-waiting { opacity: 0; }
+.bw-home .work-card.is-in { animation: bw-rise 600ms var(--bw-ease-out) backwards; }
+@keyframes bw-rise { from { opacity: 0; transform: translateY(14px); } }
+@keyframes bw-fade { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .bw-home .work-card.is-in { animation-name: bw-fade; animation-duration: 400ms; animation-delay: 0ms !important; }
+  .bw-home .work-card, .bw-home .work-card:hover, .bw-home .work-card:active { transform: none !important; }
+  .bw-home .frame-eco img, .bw-home .wgo .arr { transform: none !important; }
+  .bw-home .frame-ppt .deck { transition: none; }
+  .bw-home .frame-ppt .deck-l { transform: translate(-50%, -50%) translateX(-22%) rotate(-7deg) !important; }
+  .bw-home .frame-ppt .deck-r { transform: translate(-50%, -50%) translateX(22%) rotate(6deg) !important; }
+  .bw-home .frame-ppt .deck-c { transform: translate(-50%, -50%) translateY(6%) !important; }
+  .bw-home .frame-color .img-alt { clip-path: none; opacity: 0; transition: opacity 300ms ease; }
+  .bw-home .work-card:hover .frame-color .img-alt { opacity: 1; }
+}
+
+/* No.05 pricing */
 .bw-home .pricing { padding: clamp(40px, 6vw, 72px) 0 clamp(56px, 7vw, 88px); }
 .bw-home .early { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; padding: 16px 22px; border-radius: 18px; text-decoration: none;
   background: var(--coral); color: #FFF8EC; transition: background .15s ease; }
