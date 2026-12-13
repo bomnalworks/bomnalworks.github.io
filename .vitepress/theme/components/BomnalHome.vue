@@ -218,11 +218,98 @@ onBeforeUnmount(() => {
       </div>
     </section>
 
-    <!-- No.02 만든 것들: 실제 사례 + 견본. 비누공방 사이트 자체는 전자책 실습용이라 손대지 않고 그림·링크로만 소개한다. -->
-    <section class="works" id="works" ref="worksEl">
+    <!-- No.02 이렇게 이어집니다 -->
+    <section class="showcase" id="flow">
+      <svg class="orbits-dark" viewBox="0 0 720 720" fill="none" aria-hidden="true">
+        <circle cx="360" cy="360" r="150" stroke="#F6ECD4" stroke-width="1.2" />
+        <circle cx="360" cy="360" r="240" stroke="#F6ECD4" stroke-width="1.2" />
+        <circle cx="360" cy="360" r="330" stroke="#F6ECD4" stroke-width="1.2" stroke-dasharray="3 9" />
+        <circle cx="360" cy="120" r="9" fill="#E79A28" />
+        <circle cx="690" cy="360" r="6" fill="#DE5B33" />
+      </svg>
       <div class="wrap">
         <div class="sec-head">
           <span class="no">No. 02</span>
+          <h2>이렇게 이어집니다</h2>
+          <p>공짜로 확인하고, 책으로 배우고, 필요하면 맡기세요. 세 단계가 한 궤도 위에 있습니다.</p>
+        </div>
+        <div class="capsules">
+          <a class="capsule" href="https://seo.bomnalworks.com/">
+            <p class="step">STEP 01</p>
+            <div class="cdot cdot-1" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg>
+            </div>
+            <h3>무료 진단</h3>
+            <p>SEO 진단으로 내 홈페이지 상태부터 확인합니다.</p>
+            <p class="cprice">0원<small>가입 없음</small></p>
+            <span class="flow-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="capsule" href="/books">
+            <p class="step">STEP 02</p>
+            <div class="cdot cdot-2" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h12A2.5 2.5 0 0 1 19.5 6v14.5H7.5A2.5 2.5 0 0 1 5 18z" /><path d="M5 18a2.5 2.5 0 0 1 2.5-2.5h12" /></svg>
+            </div>
+            <h3>전자책</h3>
+            <p>「홈페이지 월세 탈출」로 직접 옮기는 법을 익힙니다.</p>
+            <p v-if="onSale" class="cprice">{{ BOOK_PRICE_SALE }}<small>PDF 89쪽 · 12월 31일 특가 마감</small></p>
+            <p v-else class="cprice">{{ BOOK_PRICE_LIST }}<small>PDF 89쪽 · 맛보기 14쪽 무료</small></p>
+            <span class="flow-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="capsule" href="#pricing">
+            <p class="step">STEP 03</p>
+            <div class="cdot cdot-3" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.2 13.8" /><path d="M21 3 14.5 21l-4.3-7.2L3 9.5z" /></svg>
+            </div>
+            <h3>외주 문의</h3>
+            <p>직접 하기 어려우면, 봄날웍스가 대신 만들어 드립니다.</p>
+            <p class="cprice">15만 원~<small>얼리버드 선착순 55자리 · 아래 가격표</small></p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- No.03 실험실 보관함 -->
+    <section class="lab" id="lab">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="no">No. 03</span>
+          <h2>실험실 보관함</h2>
+          <p>아직 궤도를 도는 중인 것들. 만들고, 실험하고, 가끔 접습니다.</p>
+        </div>
+        <div class="index-list">
+          <div class="index-row">
+            <span class="idx">i.</span>
+            <a class="name" href="/app">봄날 메모</a>
+            <span class="status status-on">무료 공개</span>
+            <span class="one">바탕화면에 붙여 두는 스티커 메모. 윈도우와 리눅스 민트에서 씁니다.</span>
+          </div>
+          <div class="index-row">
+            <span class="idx">ii.</span>
+            <a class="name" href="/app#claudepet">ClaudePet</a>
+            <span class="status status-on">무료 공개</span>
+            <span class="one">Claude·Gemini 사용량을 바탕화면에서 보여 주는 윈도우 데스크톱 펫.</span>
+          </div>
+          <div class="index-row">
+            <span class="idx">iii.</span>
+            <a class="name" href="https://bomnal-lab.github.io/" target="_blank" rel="noopener">봄날비누공방</a>
+            <span class="status status-ex">실습 예시</span>
+            <span class="one">전자책 실습대로 만든 견본 홈페이지. 책을 따라 하면 이런 사이트가 나옵니다.</span>
+          </div>
+          <div class="index-row">
+            <span class="idx">iv.</span>
+            <a class="name" href="/services">업종별 0원 홈페이지 템플릿</a>
+            <span class="status status-soon">준비 중</span>
+            <span class="one">동네 가게·공방·소규모 회사용 정적 템플릿 5종을 다듬고 있습니다.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- No.04 만든 것들: 실제 사례 + 견본. 비누공방 사이트 자체는 전자책 실습용이라 손대지 않고 그림·링크로만 소개한다. -->
+    <section class="works" id="works" ref="worksEl">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="no">No. 04</span>
           <h2>만든 것들</h2>
           <p>실제로 맡아 만든 홈페이지와, 책·도안·PPT로 만든 견본입니다. 눌러서 직접 보세요.</p>
         </div>
@@ -279,93 +366,6 @@ onBeforeUnmount(() => {
               <span class="wgo">5종 모두 보기 <span class="arr" aria-hidden="true">→</span></span>
             </div>
           </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- No.03 이렇게 이어집니다 -->
-    <section class="showcase" id="flow">
-      <svg class="orbits-dark" viewBox="0 0 720 720" fill="none" aria-hidden="true">
-        <circle cx="360" cy="360" r="150" stroke="#F6ECD4" stroke-width="1.2" />
-        <circle cx="360" cy="360" r="240" stroke="#F6ECD4" stroke-width="1.2" />
-        <circle cx="360" cy="360" r="330" stroke="#F6ECD4" stroke-width="1.2" stroke-dasharray="3 9" />
-        <circle cx="360" cy="120" r="9" fill="#E79A28" />
-        <circle cx="690" cy="360" r="6" fill="#DE5B33" />
-      </svg>
-      <div class="wrap">
-        <div class="sec-head">
-          <span class="no">No. 03</span>
-          <h2>이렇게 이어집니다</h2>
-          <p>공짜로 확인하고, 책으로 배우고, 필요하면 맡기세요. 세 단계가 한 궤도 위에 있습니다.</p>
-        </div>
-        <div class="capsules">
-          <a class="capsule" href="https://seo.bomnalworks.com/">
-            <p class="step">STEP 01</p>
-            <div class="cdot cdot-1" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg>
-            </div>
-            <h3>무료 진단</h3>
-            <p>SEO 진단으로 내 홈페이지 상태부터 확인합니다.</p>
-            <p class="cprice">0원<small>가입 없음</small></p>
-            <span class="flow-arrow" aria-hidden="true">→</span>
-          </a>
-          <a class="capsule" href="/books">
-            <p class="step">STEP 02</p>
-            <div class="cdot cdot-2" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h12A2.5 2.5 0 0 1 19.5 6v14.5H7.5A2.5 2.5 0 0 1 5 18z" /><path d="M5 18a2.5 2.5 0 0 1 2.5-2.5h12" /></svg>
-            </div>
-            <h3>전자책</h3>
-            <p>「홈페이지 월세 탈출」로 직접 옮기는 법을 익힙니다.</p>
-            <p v-if="onSale" class="cprice">{{ BOOK_PRICE_SALE }}<small>PDF 89쪽 · 12월 31일 특가 마감</small></p>
-            <p v-else class="cprice">{{ BOOK_PRICE_LIST }}<small>PDF 89쪽 · 맛보기 14쪽 무료</small></p>
-            <span class="flow-arrow" aria-hidden="true">→</span>
-          </a>
-          <a class="capsule" href="#pricing">
-            <p class="step">STEP 03</p>
-            <div class="cdot cdot-3" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.2 13.8" /><path d="M21 3 14.5 21l-4.3-7.2L3 9.5z" /></svg>
-            </div>
-            <h3>외주 문의</h3>
-            <p>직접 하기 어려우면, 봄날웍스가 대신 만들어 드립니다.</p>
-            <p class="cprice">15만 원~<small>얼리버드 선착순 55자리 · 아래 가격표</small></p>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- No.04 실험실 보관함 -->
-    <section class="lab" id="lab">
-      <div class="wrap">
-        <div class="sec-head">
-          <span class="no">No. 04</span>
-          <h2>실험실 보관함</h2>
-          <p>아직 궤도를 도는 중인 것들. 만들고, 실험하고, 가끔 접습니다.</p>
-        </div>
-        <div class="index-list">
-          <div class="index-row">
-            <span class="idx">i.</span>
-            <a class="name" href="/app">봄날 메모</a>
-            <span class="status status-on">무료 공개</span>
-            <span class="one">바탕화면에 붙여 두는 스티커 메모. 윈도우와 리눅스 민트에서 씁니다.</span>
-          </div>
-          <div class="index-row">
-            <span class="idx">ii.</span>
-            <a class="name" href="/app#claudepet">ClaudePet</a>
-            <span class="status status-on">무료 공개</span>
-            <span class="one">Claude·Gemini 사용량을 바탕화면에서 보여 주는 윈도우 데스크톱 펫.</span>
-          </div>
-          <div class="index-row">
-            <span class="idx">iii.</span>
-            <a class="name" href="https://bomnal-lab.github.io/" target="_blank" rel="noopener">봄날비누공방</a>
-            <span class="status status-ex">실습 예시</span>
-            <span class="one">전자책 실습대로 만든 견본 홈페이지. 책을 따라 하면 이런 사이트가 나옵니다.</span>
-          </div>
-          <div class="index-row">
-            <span class="idx">iv.</span>
-            <a class="name" href="/services">업종별 0원 홈페이지 템플릿</a>
-            <span class="status status-soon">준비 중</span>
-            <span class="one">동네 가게·공방·소규모 회사용 정적 템플릿 5종을 다듬고 있습니다.</span>
-          </div>
         </div>
       </div>
     </section>
