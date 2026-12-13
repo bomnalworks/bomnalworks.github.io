@@ -321,7 +321,8 @@ onBeforeUnmount(() => revealIO?.disconnect())
           <a class="work-card" href="/books">
             <div class="frame frame-color">
               <img src="/images/home/coloring-1.jpg" alt="어르신 색칠공부 도안 미리보기: 사과, 찻주전자, 해바라기, 고양이 등 10장" width="800" height="416" loading="lazy" decoding="async" />
-              <img class="img-alt" src="/images/home/coloring-2.jpg" alt="" aria-hidden="true" width="800" height="416" loading="lazy" decoding="async" />
+              <!-- 잘려서 안 보이는 그림은 브라우저가 지연 로딩을 미루므로, 이 한 장만 낮은 우선순위로 바로 받는다 -->
+              <img class="img-alt" src="/images/home/coloring-2.jpg" alt="" aria-hidden="true" width="800" height="416" fetchpriority="low" decoding="async" />
             </div>
             <div class="wbody">
               <p class="wkind"><span class="wtag wtag-own">직접 출간</span>그림 도안 · 종이책</p>
@@ -606,9 +607,8 @@ onBeforeUnmount(() => revealIO?.disconnect())
 .bw-home .frame-eco img { object-position: top; transition: transform 300ms var(--bw-ease-out); }
 .bw-home .frame-soap img { object-position: 50% 72%; }
 .bw-home .frame-soap .img-alt { object-position: 50% 30%; opacity: 0; transition: opacity 300ms ease; }
-.bw-home .frame-color { background: #fff; }
 .bw-home .frame-color img { object-fit: contain; padding: 4% 3%; }
-.bw-home .frame-color .img-alt { background: #fff; clip-path: inset(0 100% 0 0); transition: clip-path 450ms var(--bw-ease-in-out); }
+.bw-home .frame-color .img-alt { clip-path: inset(0 100% 0 0); transition: clip-path 450ms var(--bw-ease-in-out); }
 .bw-home .frame-ppt { background: var(--icon-amber-bg); }
 .bw-home .frame-ppt .deck { inset: auto; left: 50%; top: 50%; width: 62%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px;
   box-shadow: 0 10px 24px -12px rgba(44, 32, 21, .5); transition: transform 260ms var(--bw-ease-out); }
