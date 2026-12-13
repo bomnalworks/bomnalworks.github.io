@@ -300,7 +300,7 @@ onBeforeUnmount(() => revealIO?.disconnect())
             <div class="wbody">
               <p class="wkind"><span class="wtag wtag-real">실제 사례</span>홈페이지 이전·리뉴얼</p>
               <h3>(주)에코프리넷</h3>
-              <p class="wdesc">10년 쓰던 워드프레스 홈페이지를 새로 만들어 옮기고, 매달 나가던 호스팅비를 0원으로 줄였습니다.</p>
+              <p class="wdesc">2015년부터 쓰던 워드프레스 홈페이지를 새로 만들어 옮기고, 매달 나가던 호스팅비를 0원으로 줄였습니다.</p>
               <span class="wgo">작업 내용 보기 <span class="arr" aria-hidden="true">→</span></span>
             </div>
           </a>
