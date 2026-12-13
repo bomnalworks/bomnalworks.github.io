@@ -27,6 +27,24 @@ refreshSale()
 const worksEl = ref<HTMLElement | null>(null)
 const REVEAL_DELAYS = [0, 90, 160, 210]
 let revealIO: IntersectionObserver | null = null
+let demoIO: IntersectionObserver | null = null
+
+// 휴대폰처럼 마우스가 없는 화면은 hover 미리보기를 못 본다. 카드가 화면에 충분히 들어오면
+// 그 미리보기(비누 갤러리, 색칠 두 번째 장, PPT 펼치기)를 한 번만 저절로 보여 주고 제자리로 돌아온다.
+function setupTouchDemo() {
+  const root = worksEl.value
+  if (!root || typeof IntersectionObserver === 'undefined') return
+  if (!window.matchMedia('(hover: none)').matches) return
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+  demoIO = new IntersectionObserver((entries) => {
+    for (const e of entries) {
+      if (!e.isIntersecting) continue
+      e.target.classList.add('is-demo')
+      demoIO?.unobserve(e.target)
+    }
+  }, { threshold: 0.6 })
+  root.querySelectorAll('.work-card').forEach((el) => demoIO!.observe(el))
+}
 
 function setupReveal() {
   const root = worksEl.value
@@ -52,8 +70,12 @@ function setupReveal() {
 onMounted(() => {
   refreshSale()
   setupReveal()
+  setupTouchDemo()
 })
-onBeforeUnmount(() => revealIO?.disconnect())
+onBeforeUnmount(() => {
+  revealIO?.disconnect()
+  demoIO?.disconnect()
+})
 </script>
 
 <template>
@@ -642,8 +664,19 @@ onBeforeUnmount(() => revealIO?.disconnect())
 /* 처음 화면에 들어올 때 한 번: 아래에서 14px 떠오르며 보인다. 'backwards' 라서 끝나면 hover 움직임을 막지 않는다. */
 .bw-home .work-card.is-waiting { opacity: 0; }
 .bw-home .work-card.is-in { animation: bw-rise 600ms var(--bw-ease-out) backwards; }
-@keyframes bw-rise { from { opacity: 0; transform: translateY(14px); } }
+@keyframes bw-rise { from { opacity: 0; transform: translateY(20px); } }
 @keyframes bw-fade { from { opacity: 0; } }
+/* 마우스 없는 화면: 카드가 60% 보이면 한 번만 미리보기를 보여 주고 돌아온다 (떠오르기가 끝난 뒤 시작). */
+.bw-home .work-card.is-demo .frame-soap .img-alt { animation: bw-demo-fade 2800ms ease-in-out 700ms both; }
+.bw-home .work-card.is-demo .frame-color .img-alt { animation: bw-demo-wipe 2800ms var(--bw-ease-in-out) 700ms both; }
+.bw-home .work-card.is-demo .deck-l { animation: bw-demo-deck-l 2200ms var(--bw-ease-in-out) 700ms both; }
+.bw-home .work-card.is-demo .deck-r { animation: bw-demo-deck-r 2200ms var(--bw-ease-in-out) 700ms both; }
+.bw-home .work-card.is-demo .frame-eco img { animation: bw-demo-zoom 2400ms var(--bw-ease-in-out) 700ms both; }
+@keyframes bw-demo-fade { 0%, 100% { opacity: 0; } 25%, 70% { opacity: 1; } }
+@keyframes bw-demo-wipe { 0% { clip-path: inset(0 100% 0 0); } 30%, 70% { clip-path: inset(0 0 0 0); } 100% { clip-path: inset(0 0 0 100%); } }
+@keyframes bw-demo-deck-l { 0%, 100% { transform: translate(-50%, -50%) translateX(-22%) rotate(-7deg); } 35%, 65% { transform: translate(-50%, -50%) translateX(-30%) rotate(-11deg); } }
+@keyframes bw-demo-deck-r { 0%, 100% { transform: translate(-50%, -50%) translateX(22%) rotate(6deg); } 35%, 65% { transform: translate(-50%, -50%) translateX(30%) rotate(10deg); } }
+@keyframes bw-demo-zoom { 0%, 100% { transform: none; } 40%, 70% { transform: scale(1.05); } }
 @media (prefers-reduced-motion: reduce) {
   .bw-home .work-card.is-in { animation-name: bw-fade; animation-duration: 400ms; animation-delay: 0ms !important; }
   .bw-home .work-card, .bw-home .work-card:hover, .bw-home .work-card:active { transform: none !important; }
