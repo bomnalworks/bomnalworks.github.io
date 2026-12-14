@@ -1,7 +1,7 @@
 ---
 title: 앱 - 직접 만들어 무료로 나눕니다
 outline: false
-description: 봄날웍스가 직접 만들어 쓰는 무료 PC 프로그램. 바탕화면 스티커 메모 '봄날 메모'(윈도우·리눅스)와 Claude·Gemini 사용량 데스크톱 펫 'ClaudePet'(윈도우)을 바로 받을 수 있습니다.
+description: 봄날웍스가 직접 만들어 쓰는 무료 PC 프로그램. 바탕화면 스티커 메모 '봄날 메모'(윈도우·리눅스)와 Claude·Gemini 사용량 데스크톱 펫 'ClaudePet'(윈도우·리눅스)을 바로 받을 수 있습니다.
 ---
 
 # 앱 · 직접 만들어 무료로 나눕니다
@@ -23,10 +23,10 @@ description: 봄날웍스가 직접 만들어 쓰는 무료 PC 프로그램. 바
     <img src="/images/app/claudepet-128.png" alt="ClaudePet 고양이 캐릭터" width="128" height="128" loading="lazy" decoding="async" style="image-rendering: pixelated; object-fit: contain; background: var(--vp-c-bg-soft); padding: 12px;">
     <div>
       <h3>ClaudePet (v1.3)</h3>
-      <p class="book-for">Claude · Gemini(Antigravity) 사용량 데스크톱 펫 · 윈도우 · 무료</p>
+      <p class="book-for">Claude · Gemini(Antigravity) 사용량 데스크톱 펫 · 윈도우 · 리눅스 민트 · 무료</p>
       <p>고양이·강아지·펭귄·거북이 캐릭터가 작업표시줄 위를 걸어 다니며 Claude Code와 Gemini(Antigravity)의 5시간·주간 사용량을 배에 %로 보여 줍니다. 클릭 한 번으로 Claude와 Gemini를 오가고, 더블클릭하면 초기화 남은 시각과 상세 패널이 열립니다.</p>
-      <p class="buy-links"><a href="/files/app/ClaudePet.exe" download>윈도우용 받기 (약 36MB)</a> <a href="/blog/2026-12-07-claudepet-gemini">자세한 소개 글 →</a></p>
-      <p class="price-note">설치 없이 바로 실행 · 자동 업데이트 지원 · <a href="#claudepet-guide">사용법·주의사항 ↓</a></p>
+      <p class="buy-links"><a href="/files/app/ClaudePet.exe" download>윈도우용 받기 (약 36MB)</a> <a href="/files/app/claudepet-linux.zip" download>리눅스용 받기 (zip, 약 28MB)</a> <a href="/blog/2026-12-07-claudepet-gemini">자세한 소개 글 →</a></p>
+      <p class="price-note">윈도우는 설치 없이 바로 실행 · 리눅스판(1.4)은 리눅스 민트 22.3(시나몬)에서 확인 · 자동 업데이트 지원 · <a href="#claudepet-guide">사용법·주의사항 ↓</a></p>
     </div>
   </div>
 </div>
@@ -121,10 +121,12 @@ description: 봄날웍스가 직접 만들어 쓰는 무료 PC 프로그램. 바
 
 - **Claude 사용량**: 이 PC에서 Claude Code에 로그인되어 있어야 합니다.
 - **Gemini 사용량**: Antigravity CLI(`agy`)가 설치되어 있어야 합니다. PowerShell에서 `irm https://antigravity.google/cli/install.ps1 | iex`로 설치합니다.
+- **리눅스**: zip을 풀고 폴더에서 터미널을 열어 `sh install.sh`를 실행합니다. 메뉴에 ClaudePet이 생기고, 다음 로그인부터 자동으로 켜집니다(sudo 필요 없음). 지울 때는 `sh uninstall.sh`를 실행한 뒤 폴더를 지웁니다. Gemini는 `agy`가 PATH나 `~/.local/bin`에 있으면 알아서 찾습니다.
 - 처음 실행할 때 "Windows의 PC 보호" 창이 뜨면 **추가 정보 → 실행**을 누릅니다(개인 프로그램이라 코드 서명이 없습니다).
 
 ### 알고 쓰셔야 할 것 · 개인 정보
 
 - Claude 사용량은 PC에 저장된 Claude Code 로그인 정보로 Anthropic에 직접 조회합니다. 공식 공개 API가 아니므로 Anthropic 쪽 변경에 따라 동작이 멈출 수 있습니다. 개인 용도로만 써 주세요.
 - 사용량과 로그인 정보는 봄날웍스 서버로 보내지 않습니다. 켤 때와 하루 한 번 새 버전 파일만 확인합니다. 자세한 내용은 [개인정보처리방침](/privacy#claudepet-pc-앱)에 있습니다.
+- 리눅스판은 X11 화면에서만 제대로 움직입니다(리눅스 민트 시나몬은 기본이 X11). Wayland에서는 다른 창 위치를 알 수 없어 창 타기와 패널 바깥 클릭이 안 됩니다. 캐릭터 테두리도 윈도우판보다 조금 거칩니다.
 - 버그 제보는 `contact@bomnalworks.com`으로 알려 주세요.

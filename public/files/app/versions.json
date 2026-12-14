@@ -10,5 +10,11 @@
     "url": "https://bomnalworks.com/files/app/ClaudePet.exe",
     "sha256": "869a46ed3b38dc6457b4ee21094e8cc5b506ed310f47edb700babd58004a8a29",
     "page": "https://bomnalworks.com/app#claudepet"
+  },
+  "claudepet-linux": {
+    "version": "1.4.0",
+    "url": "https://bomnalworks.com/files/app/ClaudePet-linux",
+    "sha256": "a8853ce25d2e7e8cbbafe8626d7624f8fb872b8f3244e4fadae54b2c94c45ee7",
+    "page": "https://bomnalworks.com/app#claudepet"
   }
 }

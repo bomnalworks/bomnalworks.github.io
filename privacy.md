@@ -88,11 +88,11 @@ Google 애널리틱스가 쿠키로 방문을 셉니다. 브라우저에서 쿠�
 
 ## ClaudePet (PC 앱)
 
-`bomnalworks.com`에서 나눠 드리는 사용량 위젯 'ClaudePet'(윈도우)은 **사용량과 로그인 정보를 봄날웍스로 보내지 않습니다.**
+`bomnalworks.com`에서 나눠 드리는 사용량 위젯 'ClaudePet'(윈도우·리눅스)은 **사용량과 로그인 정보를 봄날웍스로 보내지 않습니다.**
 
 - Claude 사용량은 그 PC에 저장된 Claude Code 로그인 정보로 Anthropic에 3분마다 직접 물어봅니다. 로그인 정보가 만료되면 Anthropic에서 새로 받아 같은 자리에 저장합니다. 로그인 정보는 Anthropic 말고 다른 곳으로 보내지 않습니다.
 - Gemini 사용량은 이용자가 직접 설치한 Antigravity CLI(`agy`)를 그 PC에서 실행해 읽습니다.
-- 지금 쓰는 Claude Code 창의 사용량은 그 PC의 대화 기록 파일에서 토큰 수만 읽습니다. 모델별로 본 가장 큰 토큰 수를 그 PC의 `%LOCALAPPDATA%\ClaudePet\ctx_learn.json`에 저장합니다.
+- 지금 쓰는 Claude Code 창의 사용량은 그 PC의 대화 기록 파일에서 토큰 수만 읽습니다. 모델별로 본 가장 큰 토큰 수를 그 PC의 `%LOCALAPPDATA%\ClaudePet\ctx_learn.json`(리눅스는 `~/.cache/ClaudePet/ctx_learn.json`)에 저장합니다.
 - 프로그램 파일은 이 사이트에서 내려받습니다. 내려받을 때 사이트를 맡긴 GitHub Pages가 접속 기록을 남깁니다.
 - 켤 때와 하루 한 번 `bomnalworks.com`에서 버전 파일(`/files/app/versions.json`)을 받아 새 버전이 있는지 봅니다. 이때 사이트를 맡긴 GitHub Pages가 접속 기록(IP 주소, 앱 이름과 버전)을 남깁니다. 새 버전이 있으면 업데이트할지 묻고 고르면 새 프로그램 파일을 같은 곳에서 받습니다.
 
@@ -155,6 +155,7 @@ Google 애널리틱스가 쿠키로 방문을 셉니다. 브라우저에서 쿠�
 - 2026년 12월 8일: 봄날 SEO 진단(`seo.bomnalworks.com`) 공개에 따라 사이트 목록, 진단 URL 임시 조회·IP 속도 제한·화면 밝기 저장(홈·오락실·SEO 진단 공통)을 적음
 - 2026년 12월 11일: 봄날 주차장 친구 도전 링크(링크 주소에 단계·걸린 시간·도움 횟수를 숫자로 담음)를 적음
 - 2026년 12월 12일: 고객 디자인 시안 페이지(/design/)를 내리며 외부 글꼴 서비스(jsDelivr, Google Fonts) 항목을 뺌
+- 2026년 12월 14일: ClaudePet 리눅스판을 내며 리눅스에서 저장하는 위치(`~/.cache/ClaudePet`)를 적음. 보내는 정보는 윈도우판과 같음
 
 ## For visitors outside Korea (English) {#english}
 
