@@ -28,9 +28,9 @@ const OG_IMAGE = 'https://bomnalworks.com/og.png?v=20261212'
 
 const GA_ID = 'G-VFY32V5YRJ'
 
-// 애드센스 승인을 받으면 아래 두 값을 채운다. 비어 있으면 광고 자리는 화면에 아무것도 그리지 않는다.
-const ADSENSE_CLIENT = ''   // 예: 'ca-pub-0000000000000000'
-const ADSENSE_SLOT = ''     // 글 하단 광고 단위 ID
+// 애드센스 신청·승인용 게시자 ID. SLOT 이 비어 있으면 본 사이트 화면에는 광고 자리를 그리지 않는다.
+const ADSENSE_CLIENT = 'ca-pub-9141174953815546'
+const ADSENSE_SLOT = ''     // 글 하단 광고 단위 ID (본 사이트에는 미노출)
 
 // 무료 문의 웹폼(Web3Forms, 월 250건 무료). https://web3forms.com 에서 contact@bomnalworks.com 으로 받은 Access Key 를 넣는다.
 // 비어 있는 동안은 방문자 메일 프로그램 + 클립보드 복사로 동작한다.
